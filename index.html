@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amirarya Dalirian — Web Designer & Developer</title>
+<meta name="description" content="The portfolio of Amirarya Dalirian, a young web design and programming enthusiast from Rasht, Iran.">
+<meta name="theme-color" content="#100b10">
+<meta property="og:title" content="Amirarya Dalirian — Web Designer & Developer">
+<meta property="og:description" content="Building digital experiences through web design, programming and creative exploration.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{--maroon:#7a1230;--maroon-d:#4d0a1e;--white:#fffdfd;--tint:#f7ecef;--ink:#2a1218;--mute:#6f5159;--line:#e6d0d6;--bg:var(--white);--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0a0f;--card:#26111a;--tint:#2e1520;--ink:#f6e9ec;--mute:#c4a2ab;--line:#4a2431;--maroon:#c2475f}}
+:root[data-theme="dark"]{--bg:#1a0a0f;--card:#26111a;--tint:#2e1520;--ink:#f6e9ec;--mute:#c4a2ab;--line:#4a2431;--maroon:#c2475f;color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="bold"]{--bg:#0b0b0b;--card:#151515;--tint:#1d1a06;--ink:#fff8d6;--mute:#dcc75a;--line:#5a4c00;--maroon:#ffd400;color-scheme:dark}
+[data-theme="bold"] header{border-bottom:2px solid var(--maroon)}
+[data-theme="bold"] section h2{display:inline-block;border-bottom:4px solid var(--maroon);padding-bottom:4px}
+[data-theme="bold"] .hero h1{text-shadow:0 0 30px rgba(255,212,0,.3)}
+[data-theme="bold"] .btn:not(.ghost),[data-theme="bold"] #top,[data-theme="bold"] .lv button:hover,[data-theme="bold"] .lv button.on,[data-theme="bold"] .chips button:hover{color:#0b0b0b}
+[data-theme="bold"] .stage{box-shadow:inset 0 0 0 2px var(--maroon)}
+[data-theme="bold"] .card{border-color:var(--maroon)}
+[data-theme="bold"] .swing ellipse,[data-theme="bold"] .swing circle{fill:#ffd400}
+[data-theme="bold"] .swing path[stroke="#7a1230"],[data-theme="bold"] .swing line{stroke:#ffd400}
+[data-theme="bold"] .swing path[stroke="#4d0a1e"]{stroke:#9a7d00}
+[data-theme="bold"] .swing path[fill="#fff"]{fill:#0b0b0b}
+:root[data-theme="pink"]{--bg:#fff0f7;--card:#fff;--tint:#ffd6ea;--ink:#4a0a2c;--mute:#9b4570;--line:#f4a9cf;--maroon:#e6007a;color-scheme:light}
+[data-theme="pink"] header{border-bottom:2px solid var(--maroon)}
+[data-theme="pink"] section h2{display:inline-block;border-bottom:4px solid var(--maroon);padding-bottom:4px}
+[data-theme="pink"] .stage{box-shadow:inset 0 0 0 2px var(--maroon)}
+[data-theme="pink"] .card{border-color:var(--maroon)}
+[data-theme="pink"] .swing ellipse,[data-theme="pink"] .swing circle{fill:#e6007a}
+[data-theme="pink"] .swing path[stroke="#7a1230"],[data-theme="pink"] .swing line{stroke:#e6007a}
+[data-theme="pink"] .swing path[stroke="#4d0a1e"]{stroke:#8f0049}
+:root[data-theme="mix"]{--bg:#0b0b0b;--card:#16111a;--tint:#221027;--ink:#fff6d9;--mute:#f0a6cf;--line:#5e2447;--maroon:#ffd400;--pk:#ff2e93;--grad:linear-gradient(90deg,#ffd400,#ff2e93);color-scheme:dark}
+[data-theme="mix"] header{border-bottom:2px solid;border-image:var(--grad) 1}
+[data-theme="mix"] section h2{display:inline-block;border-bottom:4px solid;border-image:var(--grad) 1;padding-bottom:4px}
+[data-theme="mix"] .hero h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+[data-theme="mix"] .btn:not(.ghost),[data-theme="mix"] #top,[data-theme="mix"] .chips button:hover,[data-theme="mix"] .lv button:hover,[data-theme="mix"] .lv button.on{background:var(--grad);color:#0b0b0b;border-color:transparent}
+[data-theme="mix"] .card{border-color:var(--pk)}
+[data-theme="mix"] .stage{box-shadow:inset 0 0 0 2px var(--pk)}
+[data-theme="mix"] .stickers span{box-shadow:3px 3px 0 var(--pk)}
+[data-theme="mix"] .syms,[data-theme="mix"] .web{color:var(--pk)}
+[data-theme="mix"] .swing ellipse{fill:#ff2e93}
+[data-theme="mix"] .swing circle{fill:#ffd400}
+[data-theme="mix"] .swing path[stroke="#7a1230"]{stroke:#ff2e93}
+[data-theme="mix"] .swing line{stroke:#ffd400}
+[data-theme="mix"] .swing path[stroke="#4d0a1e"]{stroke:#d81b78}
+[data-theme="mix"] .swing path[fill="#fff"]{fill:#0b0b0b}
+html{height:100%;scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:17px/1.65 "Bricolage Grotesque","Vazirmatn",system-ui,sans-serif}
+[dir=rtl] body,[dir=rtl]{font-family:"Vazirmatn","Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3{line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:6px;height:60px;overflow-x:auto}
+nav .brand{font-weight:800;color:var(--maroon);margin-inline-end:auto;white-space:nowrap}
+nav a.l{padding:6px 10px;text-decoration:none;border-radius:8px;white-space:nowrap;font-size:15px}
+nav a.l:hover{background:var(--tint)}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--maroon);background:var(--maroon);color:#fff;padding:9px 18px;border-radius:10px;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--maroon)}
+#mx,#pk,#bw{display:none!important}
+button:focus-visible,a:focus-visible{outline:3px solid var(--maroon);outline-offset:2px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding:56px 0 44px;min-height:64vh}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;color:var(--maroon)}
+.hero p{max-width:34em;color:var(--mute);margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:relative;height:420px;background:var(--tint);border-radius:28px;overflow:hidden}
+.swing{position:absolute;top:0;left:50%;width:0;height:0;transform-origin:0 0;animation:sw 3.4s ease-in-out infinite alternate}
+.swing svg{position:absolute;left:-60px;top:0;overflow:visible}
+@keyframes sw{from{transform:rotate(-32deg)}to{transform:rotate(32deg)}}
+.hero{position:relative}.hero>div:not(.syms){position:relative;z-index:1}
+.syms{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--maroon);font:700 28px/1 ui-monospace,Consolas,monospace}
+.syms span{position:absolute;opacity:.16;animation:bob 6s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-10px) rotate(-6deg)}to{transform:translateY(12px) rotate(6deg)}}
+.stickers{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stickers span{padding:6px 14px;border:2px solid var(--maroon);border-radius:10px;background:var(--tint);color:var(--maroon);font:700 14px ui-monospace,Consolas,monospace;box-shadow:3px 3px 0 var(--maroon);transform:rotate(-2deg)}
+.stickers span:nth-child(even){transform:rotate(2deg)}
+[dir=rtl] .stickers span{font-family:"Vazirmatn",sans-serif}
+.web{position:absolute;top:0;left:0;color:var(--maroon);opacity:.4}.web.b{top:auto;left:auto;right:0;bottom:0;transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.syms span{animation:none}}
+section,footer{position:relative}
+section>*:not(.syms):not(.web),footer .wrap{position:relative;z-index:1}
+section .web{width:110px;height:110px;opacity:.3}
+section .web.r{left:auto;right:0;transform:scaleX(-1)}
+.empty .stickers{justify-content:center}
+.proj h3{font-size:1.2rem;color:var(--maroon)}.proj p{color:var(--mute);margin:0 0 14px}.proj .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--tint);color:var(--maroon)}
+#plist{margin-bottom:20px}
+section .stickers{margin-top:22px}
+section{padding:60px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--maroon);margin-bottom:10px}
+.sub{color:var(--mute);margin:0 0 28px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:1.15rem;margin-bottom:10px}
+.lv{display:flex;gap:6px;flex-wrap:wrap}
+.lv button{font-size:13px;padding:4px 12px;border-radius:99px;background:var(--tint);color:var(--maroon);border:1px solid var(--line)}
+.lv button:hover,.lv button.on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+#panel{margin-top:16px}#panel h4{margin:18px 0 4px;color:var(--maroon)}#panel p{margin:0 0 8px}
+pre{background:var(--tint);padding:12px;border-radius:10px;overflow-x:auto;direction:ltr;text-align:left;font-size:14px;margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{padding:8px 16px;border:1.5px solid var(--maroon);border-radius:99px;font-weight:600;color:var(--maroon);background:transparent}
+.chips button:hover{background:var(--maroon);color:#fff}
+.empty{border:2px dashed var(--line);border-radius:14px;padding:34px;text-align:center;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+#top{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;padding:0;display:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.stage{height:320px}}
+@media(prefers-reduced-motion:reduce){.swing{animation:none}html{scroll-behavior:auto}}
+
+/* AMIRARYA SIGNATURE SYSTEM — premium portfolio layer */
+:root{--maroon:#8f183b;--maroon-d:#4b1027;--accent:#f05b78;--gold:#e7b66a;--bg:#100b10;--card:#191219;--tint:#241720;--ink:#f7eff2;--mute:#b9a5ae;--line:#382632;--surface:rgba(255,255,255,.035);--radius:22px;--shadow:0 24px 70px rgba(0,0,0,.24);--font-en:"Bricolage Grotesque",Inter,system-ui,sans-serif;--font-fa:"Vazirmatn",Tahoma,sans-serif;color-scheme:dark}
+:root[data-theme="light"]{--bg:#f8f4f5;--card:#fff;--tint:#f0e5e9;--ink:#24131a;--mute:#705b64;--line:#e6d6dc;--surface:rgba(80,20,45,.035);color-scheme:light}
+*{box-sizing:border-box}html{scroll-padding-top:90px}body{font-family:var(--font-en);font-size:16px;line-height:1.75;background:var(--bg);background-image:radial-gradient(ellipse at 10% 5%,rgba(143,24,59,.18),transparent 34%),radial-gradient(ellipse at 92% 38%,rgba(240,91,120,.08),transparent 30%),linear-gradient(135deg,transparent 0 49.8%,rgba(255,255,255,.018) 50%,transparent 50.2%);background-attachment:fixed;overflow-x:hidden}
+[dir=rtl] body,[dir=rtl]{font-family:var(--font-fa)}.wrap{max-width:1180px;padding-inline:26px}header{background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(18px);border-color:var(--line)}nav{height:76px;gap:12px}nav .brand{display:flex;align-items:center;gap:12px;font-size:16px;letter-spacing:-.3px;color:var(--ink)}.brand-mark{width:39px;height:39px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#168bd2,#07528f);box-shadow:0 8px 24px #0878bd44}.brand-mark svg{width:26px;height:26px}nav a.l{font-size:14px;color:var(--mute);padding:8px 11px}nav a.l:hover{color:var(--ink);background:var(--surface)}button,.btn{border-radius:13px;padding:11px 18px;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid transparent}.btn{background:linear-gradient(120deg,var(--maroon),#b72e58);box-shadow:0 10px 26px #8f183b38}.btn:hover,button:hover{transform:translateY(-3px);box-shadow:0 13px 30px #8f183b35}.btn.ghost,button.ghost{border-color:var(--line);background:var(--surface);color:var(--ink)}
+.hero{min-height:calc(88vh - 76px);grid-template-columns:1.12fr .88fr;gap:6vw;padding:72px 0 84px;position:relative}.hero:before{content:"";position:absolute;inset:8% -18% 0 25%;pointer-events:none;background:radial-gradient(ellipse,rgba(143,24,59,.15),transparent 65%);filter:blur(30px)}.hero h1{font-size:clamp(3.2rem,7vw,6.2rem);line-height:1.02;letter-spacing:-.065em;background:linear-gradient(120deg,var(--ink) 15%,#f17b91 72%,#d6a86a);-webkit-background-clip:text;background-clip:text;color:transparent;max-width:800px}.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font:700 12px var(--font-en);letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}.hero .eyebrow:before{content:"";width:26px;height:1px;background:var(--accent)}.hero p{max-width:610px;color:var(--mute);font-size:clamp(1rem,1.5vw,1.2rem);margin:24px 0 30px}.hero .hero-meta{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:27px;color:var(--mute);font-size:13px}.hero-meta span{display:inline-flex;align-items:center;gap:8px}.hero-meta svg{width:16px;height:16px;color:var(--accent)}.stage{height:490px;background:linear-gradient(145deg,#281522,#120d15 68%);border:1px solid #6b3048;border-radius:34px;box-shadow:var(--shadow);overflow:hidden;isolation:isolate}.stage:before,.stage:after{content:"";position:absolute;border:1px solid #f17b9125;border-radius:50%;width:340px;height:340px;left:50%;top:50%;transform:translate(-50%,-50%)}.stage:after{width:440px;height:440px;border-style:dashed;animation:orbit 45s linear infinite}.swing{display:none}.avatar-wrap{position:absolute;inset:0;display:grid;place-items:center;z-index:2}.avatar{width:min(76%,350px);filter:drop-shadow(0 30px 32px #0008);animation:avatarFloat 6s ease-in-out infinite}.avatar-glow{position:absolute;width:220px;height:220px;border-radius:50%;background:#c3326035;filter:blur(55px)}.stage-label{position:absolute;z-index:3;bottom:22px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;color:#e9d8df;font:12px ui-monospace,monospace}.stage-label b{color:#f18ba0}.syms span{opacity:.13;color:#f17b91}.stickers{gap:9px;margin-top:30px}.stickers span{background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:none;transform:none!important;color:var(--mute);font:600 12px var(--font-en);padding:7px 13px}.web{opacity:.15}
+section{padding:94px 0;border-top:1px solid var(--line)}section h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;color:var(--ink);margin-bottom:14px}section h2:after{content:"";display:block;width:52px;height:3px;margin-top:15px;border-radius:5px;background:linear-gradient(90deg,var(--maroon),var(--accent))}.sub{max-width:720px;color:var(--mute);font-size:1.04rem;margin-bottom:34px}.grid{gap:20px}.card{background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--card) 86%,var(--maroon)));border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 10px 32px #0000000c;transition:transform .3s,border-color .3s,box-shadow .3s}.card:hover{transform:translateY(-7px);border-color:#a94365;box-shadow:var(--shadow)}.card h3{font-size:1.22rem;letter-spacing:-.02em}.proj h3{color:var(--ink)}.proj p{color:var(--mute);line-height:1.8}.tags span{border:1px solid var(--line);font-size:12px;padding:4px 10px}.chips button{border-color:var(--line);background:var(--surface);color:var(--ink);border-radius:12px}.chips button:hover{background:var(--maroon);color:#fff}.lv button{border-radius:10px;padding:6px 12px}.empty{border:1px dashed var(--line);background:var(--surface);border-radius:var(--radius)}footer{border-color:var(--line)}
+/* signature sections */
+.section-kicker{font:700 11px var(--font-en);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:10px}.about-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.about-copy{font-size:1.08rem;color:var(--mute)}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.fact{padding:19px;border:1px solid var(--line);border-radius:17px;background:var(--surface)}.fact strong{display:block;color:var(--ink);font-size:1.05rem}.fact small{color:var(--mute)}.resume-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.resume-block{padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}.resume-block h3{margin-bottom:13px;color:var(--accent)}.resume-block p,.resume-block li{color:var(--mute)}.resume-block ul{padding-inline-start:20px;margin:0}.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:25px}.skill-group{padding:23px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}.skill-group .iconbox{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#8f183b22;color:var(--accent);margin-bottom:15px}.skill-group svg{width:23px;height:23px}.skill-group p{color:var(--mute);font-size:14px;margin-bottom:0}.proj-visual{height:150px;border-radius:15px;margin-bottom:20px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(circle at 65% 40%,#c5476a66,transparent 36%),linear-gradient(135deg,#25131f,#0e0b12)}.proj-visual:after{content:"";position:absolute;inset:12px;border:1px solid #ffffff24;border-radius:10px}.proj-visual span{font:800 clamp(2.5rem,5vw,4rem) var(--font-en);letter-spacing:-.08em;color:#fff;z-index:1}.project-index{font:12px ui-monospace,monospace;color:var(--accent);margin-bottom:9px;display:block}.resume-action{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.resume-action .btn{display:inline-flex;align-items:center;gap:9px}.resume-action svg{width:17px;height:17px}.contact-panel{padding:30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#8f183b20,transparent);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contact-panel h3{font-size:1.35rem}.contact-panel p{color:var(--mute);margin:5px 0 0}.icon-btn{display:inline-flex;align-items:center;gap:8px}.icon-btn svg{width:18px;height:18px}
+/* consistent icon language */
+.ui-icon{width:20px;height:20px;display:inline-block;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.brand-mark svg{fill:none;stroke:#fff;stroke-width:1.7;stroke-linejoin:round}.brand-mark svg path{fill:none}.brand-mark svg .solid{fill:#fff;stroke:none}
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(24px) scale(.99);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.is-visible{opacity:1;transform:none}.reveal-delay-1{transition-delay:.08s}.reveal-delay-2{transition-delay:.16s}.reveal-delay-3{transition-delay:.24s}@keyframes avatarFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}@keyframes orbit{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:50px;min-height:auto}.stage{height:390px;max-width:560px;width:100%;margin:auto}.about-layout,.resume-grid{grid-template-columns:1fr}.skill-groups{grid-template-columns:repeat(2,1fr)}nav{gap:5px}.wrap{padding-inline:20px}}
+@media(max-width:560px){nav{height:66px}.hero h1{font-size:clamp(2.7rem,13vw,4rem)}.stage{height:320px}.skill-groups,.facts{grid-template-columns:1fr 1fr}section{padding:68px 0}.wrap{padding-inline:17px}nav a.l{font-size:12px;padding:7px}.brand-mark{width:34px;height:34px}.brand{font-size:13px!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+@media print{body{background:#fff!important;color:#111!important}header,.hero,#about,#skills,#projects,#learn,#contact,footer,#top,.resume-action{display:none!important}#resume{display:block!important;border:0;padding:0}#resume .resume-block{break-inside:avoid;background:#fff;border:1px solid #ddd}#resume h2,#resume h3,#resume p,#resume li{color:#111!important}.wrap{max-width:none;padding:0}}
+
+
+/* Community comments */
+#community .comment-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+#community input,#community textarea{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:13px;background:var(--card);color:var(--ink);font:inherit;outline:none}
+#community textarea{grid-column:1/-1;min-height:130px;resize:vertical}
+#community input:focus,#community textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+#community .comment-actions{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#comment-status{font-size:14px;color:var(--mute);min-height:24px}
+#community .hp-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:620px){#community .comment-form{grid-template-columns:1fr}#community textarea,#community .comment-actions{grid-column:1}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<span class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M11 7 3.5 16 11 25M21 7l7.5 9-7.5 9M18.5 5l-5 22"/><path class="solid" d="M11 7 3.5 16 11 25 13 22 7.8 16 13 10z"/></svg></span><span data-en="AMIRARYA / DEV" data-fa="امیراریا / توسعه‌دهنده">AMIRARYA / DEV</span></span>
+<a class="l" href="#about" data-en="About" data-fa="درباره من">About</a>
+<a class="l" href="#skills" data-en="Skills" data-fa="مهارت‌ها">Skills</a>
+<a class="l" href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a>
+<a class="l" href="#learn" data-en="Tutorials" data-fa="آموزش‌ها">Tutorials</a>
+<a class="l" href="#community" data-en="Community" data-fa="نظرات">Community</a><a class="l" href="#contact" data-en="Contact" data-fa="تماس">Contact</a><a class="l" href="#resume" data-en="Resume" data-fa="رزومه">Resume</a>
+<button class="ghost" id="mx" type="button" aria-pressed="false" aria-label="Mixed colors theme" title="Mix">✦</button>
+<button class="ghost" id="pk" type="button" aria-pressed="false" aria-label="Pink theme" title="Pink">♥</button>
+<button class="ghost" id="bw" type="button" aria-pressed="false" aria-label="Black and yellow theme" title="Black and yellow">◆</button>
+<button class="ghost" id="theme" type="button" aria-label="Toggle dark and light theme">☾</button>
+<button class="ghost" id="lang" aria-label="Switch language">فارسی</button>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero">
+<div>
+<span class="eyebrow" data-en="WEB DESIGNER · DEVELOPER · GAME CREATOR" data-fa="طراح وب · برنامه‌نویس · علاقه‌مند به بازی‌سازی">WEB DESIGNER · DEVELOPER · GAME CREATOR</span>
+<h1 data-en="I turn ideas into digital experiences." data-fa="ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنم.">I turn ideas into digital experiences.</h1>
+<p data-en="I’m Amirarya Dalirian, a 15-year-old web design and programming enthusiast based in Rasht, Iran. I’m building my skills one project at a time, with a long-term goal: becoming capable of taking on ambitious ideas and figuring out how to make them real." data-fa="من امیراریا دلیریان هستم؛ ۱۵ ساله، علاقه‌مند به طراحی وب و برنامه‌نویسی و ساکن رشت. قدم‌به‌قدم و با ساخت پروژه مهارت‌هایم را توسعه می‌دهم. هدف بلندمدتم این است که بتوانم ایده‌های بزرگ را به راه‌حل‌های واقعی تبدیل کنم.">I’m Amirarya Dalirian, a 15-year-old web design and programming enthusiast based in Rasht, Iran. I’m building my skills one project at a time, with a long-term goal: becoming capable of taking on ambitious ideas and figuring out how to make them real.</p>
+<div class="cta"><a class="btn" href="#projects" data-en="Explore projects ↗" data-fa="مشاهده پروژه‌ها ↗">Explore projects ↗</a><a class="btn ghost" href="#resume" data-en="View my résumé" data-fa="مشاهده رزومه">View my résumé</a></div>
+<div class="hero-meta"><span><svg class="ui-icon" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Rasht, Iran" data-fa="رشت، ایران">Rasht, Iran</span></span><span><svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9l3 3-3 3M13 15h3"/></svg><span data-en="Web design & development" data-fa="طراحی و توسعه وب">Web design & development</span></span></div>
+<div class="stickers"><span>HTML / CSS</span><span>JavaScript</span><span>Creative problem-solving</span><span>Game development</span></div>
+</div>
+<div class="stage" aria-label="Custom developer avatar illustration"><div class="avatar-glow"></div><div class="avatar-wrap"><svg class="avatar" viewBox="0 0 420 470" role="img" aria-label="Stylized developer avatar wearing a dark hoodie">
+<defs><linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a52b54"/><stop offset="1" stop-color="#451326"/></linearGradient><linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2c5ad"/><stop offset="1" stop-color="#bd806f"/></linearGradient><linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29384b"/><stop offset="1" stop-color="#101722"/></linearGradient></defs>
+<ellipse cx="210" cy="437" rx="130" ry="17" fill="#000" opacity=".28"/><path d="M70 430c8-92 47-143 111-159h59c66 17 102 70 110 159z" fill="url(#hood)"/><path d="M140 283c10-38 31-58 70-58s60 20 70 58l-25 43h-90z" fill="#26131d"/><path d="M157 175c0-63 25-102 75-102s75 39 75 102v58c0 54-35 88-75 88s-75-34-75-88z" fill="url(#face)"/><path d="M150 177c-9-83 26-130 89-130 66 0 98 50 82 130l-16-29-12-52c-23 23-61 36-121 35l-10 49z" fill="#20151c"/><path d="M151 176c-24 0-28 37-10 53l17 6M307 176c24 0 28 37 10 53l-17 6" fill="url(#face)"/><path d="M185 197q15-12 29 0M247 197q15-12 29 0" fill="none" stroke="#50302e" stroke-width="5" stroke-linecap="round"/><path d="M208 229q11 7 22 0" fill="none" stroke="#8e4f4b" stroke-width="4" stroke-linecap="round"/><path d="M180 169q22-16 42-2M245 167q22-14 40 1" fill="none" stroke="#1c1418" stroke-width="8" stroke-linecap="round"/><path d="M160 285q50 35 100 0" fill="none" stroke="#e9b5a2" stroke-width="5" opacity=".6"/><path d="M94 430q14-91 74-128l42 35 42-35q63 37 74 128" fill="url(#hood)"/><path d="m168 308 42 29 42-29-16 75h-52z" fill="#1a1118"/><rect x="143" y="365" width="134" height="84" rx="12" fill="url(#screen)" stroke="#b94a6b" stroke-width="3"/><path d="M163 386h34m-34 13h68m-68 13h48" stroke="#f28aa4" stroke-width="5" stroke-linecap="round"/><path d="M246 386h13m-13 13h13" stroke="#e8b66d" stroke-width="5" stroke-linecap="round"/>
+</svg></div><div class="stage-label"><span>AMIRARYA / PORTFOLIO</span><b>BUILD · LEARN · CREATE</b></div></div>
+</div>
+<section id="about"><span class="section-kicker">01 / THE PERSON BEHIND THE CODE</span><h2 data-en="A curious mind. A builder’s mindset." data-fa="ذهنی کنجکاو؛ ذهنیت یک سازنده.">A curious mind. A builder’s mindset.</h2>
+<div class="about-layout"><div><p class="about-copy" data-en="My path into technology started at Guilan Maharat training institute on Saadi Street in Rasht. Since then, I’ve kept learning by experimenting, studying and building websites. I’m especially drawn to web design and game creation. I don’t believe learning ends at a checklist of tools — I want to understand how things work and grow into someone who can approach unfamiliar challenges with confidence." data-fa="مسیر من در دنیای فناوری از آموزشگاه گیلان مهارت در خیابان سعدی رشت شروع شد. از آن زمان با تجربه‌کردن، مطالعه و ساخت وب‌سایت به یادگیری ادامه داده‌ام. طراحی وب و بازی‌سازی بیش از همه برایم جذاب‌اند. هدفم فقط یادگرفتن چند ابزار نیست؛ می‌خواهم سازوکار فناوری را عمیق بفهمم و توانایی روبه‌روشدن با مسئله‌های تازه را به دست بیاورم.">My path into technology started at Guilan Maharat training institute on Saadi Street in Rasht. Since then, I’ve kept learning by experimenting, studying and building websites. I’m especially drawn to web design and game creation. I don’t believe learning ends at a checklist of tools — I want to understand how things work and grow into someone who can approach unfamiliar challenges with confidence.</p></div><div class="facts"><div class="fact"><strong>15</strong><small data-en="Years old" data-fa="سال سن">Years old</small></div><div class="fact"><strong>Rasht</strong><small data-en="Based in Iran" data-fa="محل زندگی: ایران">Based in Iran</small></div><div class="fact"><strong>Web</strong><small data-en="Main creative focus" data-fa="تمرکز اصلی">Main creative focus</small></div><div class="fact"><strong>Games</strong><small data-en="A passion to explore" data-fa="علاقه برای یادگیری">A passion to explore</small></div></div></div></section>
+<section id="skills"><span class="section-kicker">02 / TOOLKIT & CRAFT</span><h2 data-en="Skills I’m building." data-fa="مهارت‌هایی که در حال توسعه‌شان هستم.">Skills I’m building.</h2><p class="sub" data-en="A clear view of my learning areas — not inflated senior-level claims. Select a language below to open its learning path." data-fa="نمایی شفاف از حوزه‌های یادگیری من؛ بدون ادعای غیرواقعیِ تخصص ارشد. برای دیدن مسیر آموزشی هر مورد، آن را انتخاب کن.">A clear view of my learning areas — not inflated senior-level claims. Select a language below to open its learning path.</p>
+<div class="skill-groups"><article class="skill-group"><div class="iconbox"><svg class="ui-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9l3 2-3 2m5 0h4"/></svg></div><h3 data-en="Web design & development" data-fa="طراحی و توسعه وب">Web design & development</h3><p data-en="Building responsive interfaces, structuring pages and bringing interactive ideas to the browser." data-fa="ساخت رابط‌های واکنش‌گرا، ساختاردهی صفحات و تبدیل ایده‌های تعاملی به تجربه مرورگر.">Building responsive interfaces, structuring pages and bringing interactive ideas to the browser.</p></article>
+<article class="skill-group"><div class="iconbox"><svg class="ui-icon" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-12-4 14"/></svg></div><h3 data-en="Programming foundations" data-fa="مبانی برنامه‌نویسی">Programming foundations</h3><p data-en="Exploring programming languages, logic, reusable code and problem-solving." data-fa="آشنایی و تمرین زبان‌های برنامه‌نویسی، منطق، کدنویسی قابل‌استفاده‌مجدد و حل مسئله.">Exploring programming languages, logic, reusable code and problem-solving.</p></article>
+<article class="skill-group"><div class="iconbox"><svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 7h16v11H4zM8 4h8M9 11l2 2-2 2m4 0h3"/></svg></div><h3 data-en="Creative technology" data-fa="فناوری خلاق">Creative technology</h3><p data-en="Interested in game development, interactive experiences and learning how software systems fit together." data-fa="علاقه‌مند به بازی‌سازی، تجربه‌های تعاملی و یادگیری ارتباط بخش‌های مختلف نرم‌افزار.">Interested in game development, interactive experiences and learning how software systems fit together.</p></article></div>
+<div class="chips"><button type="button" data-s="0">Python</button><button type="button" data-s="1">JavaScript</button><button type="button" data-s="2">C++</button><button type="button" data-s="3">Java</button><button type="button" data-s="4">C#</button><button type="button" data-s="5">Go</button><button type="button" data-s="6">Linux</button><button type="button" data-s="7">Windows</button></div></section>
+<section id="projects"><h2 data-en="Projects" data-fa="پروژه‌ها">Projects</h2>
+<div class="grid" id="plist"><article class="card proj"><div class="proj-visual"><span>LM10</span></div><span class="project-index">PROJECT / 001</span>
+<h3 data-en="LM10, a Lionel Messi tribute site" data-fa="LM10، سایت ادای احترام به لیونل مسی">LM10, a Lionel Messi tribute site</h3>
+<p data-en="A fan-made tribute to Lionel Messi with his biography, career timeline, honours, records and sources. It has a built-in language switcher (English, Persian, Arabic, Spanish and Portuguese) and a responsive layout for mobile and desktop." data-fa="سایت طرفدارانه برای ادای احترام به لیونل مسی با زندگی‌نامه، خط زمانی حرفه‌ای، افتخارات، رکوردها و منابع. تغییر زبان داخلی (انگلیسی، فارسی، عربی، اسپانیایی و پرتغالی) و طراحی واکنش‌گرا برای موبایل و دسکتاپ دارد.">A fan-made tribute to Lionel Messi with his biography, career timeline, honours, records and sources. It has a built-in language switcher (English, Persian, Arabic, Spanish and Portuguese) and a responsive layout for mobile and desktop.</p>
+<div class="tags"><span data-en="5 languages" data-fa="۵ زبان">5 languages</span><span data-en="Responsive" data-fa="واکنش‌گرا">Responsive</span><span data-en="Fan project" data-fa="پروژه طرفدارانه">Fan project</span></div>
+<a class="btn" href="https://aadm10hero.netlify.app/" target="_blank" rel="noopener" data-en="Open the site" data-fa="باز کردن سایت">Open the site</a>
+</article>
+<article class="card proj"><div class="proj-visual"><span>CR7</span></div><span class="project-index">PROJECT / 002</span>
+<h3 data-en="CR7, a Cristiano Ronaldo tribute site" data-fa="CR7، سایت ادای احترام به کریستیانو رونالدو">CR7, a Cristiano Ronaldo tribute site</h3>
+<p data-en="A fan-made tribute to Cristiano Ronaldo with career stats, biography, timeline, honours, records and sources. It has a built-in language switcher (English, Persian, Arabic, Spanish and Portuguese) and a responsive layout for mobile and desktop." data-fa="سایت طرفدارانه برای ادای احترام به کریستیانو رونالدو با آمار حرفه‌ای، زندگی‌نامه، خط زمانی، افتخارات، رکوردها و منابع. تغییر زبان داخلی (انگلیسی، فارسی، عربی، اسپانیایی و پرتغالی) و طراحی واکنش‌گرا برای موبایل و دسکتاپ دارد.">A fan-made tribute to Cristiano Ronaldo with career stats, biography, timeline, honours, records and sources. It has a built-in language switcher (English, Persian, Arabic, Spanish and Portuguese) and a responsive layout for mobile and desktop.</p>
+<div class="tags"><span data-en="5 languages" data-fa="۵ زبان">5 languages</span><span data-en="Responsive" data-fa="واکنش‌گرا">Responsive</span><span data-en="Fan project" data-fa="پروژه طرفدارانه">Fan project</span></div>
+<a class="btn" href="https://aadcr7hero.netlify.app/" target="_blank" rel="noopener" data-en="Open the site" data-fa="باز کردن سایت">Open the site</a>
+</article></div>
+<div class="empty"><p data-en="No projects uploaded yet. Each project will get its own page with a description, the tools used and a link." data-fa="هنوز پروژه‌ای آپلود نشده. هر پروژه صفحه خودش را با توضیح، ابزارهای استفاده‌شده و لینک خواهد داشت.">No projects uploaded yet. Each project will get its own page with a description, the tools used and a link.</p></div></section>
+
+
+<section id="resume"><span class="section-kicker">03 / PROFILE SNAPSHOT</span><h2 data-en="Résumé" data-fa="رزومه">Résumé</h2><p class="sub" data-en="A concise, honest snapshot of my current path, interests and direction." data-fa="نمایی کوتاه و صادقانه از مسیر فعلی، علاقه‌ها و هدف‌های من.">A concise, honest snapshot of my current path, interests and direction.</p>
+<div class="resume-grid"><article class="resume-block"><h3 data-en="Profile" data-fa="معرفی">Profile</h3><p data-en="Amirarya Dalirian · 15 · Rasht, Iran. Aspiring web designer and programmer focused on learning through practical projects." data-fa="امیراریا دلیریان · ۱۵ ساله · رشت، ایران. علاقه‌مند به طراحی وب و برنامه‌نویسی با تمرکز بر یادگیری از راه پروژه‌های عملی.">Amirarya Dalirian · 15 · Rasht, Iran. Aspiring web designer and programmer focused on learning through practical projects.</p></article>
+<article class="resume-block"><h3 data-en="Learning journey" data-fa="مسیر یادگیری">Learning journey</h3><p data-en="Started learning at Guilan Maharat training institute, Saadi Street, Rasht. Continuing through independent practice, experimentation and personal web projects." data-fa="شروع یادگیری در آموزشگاه گیلان مهارت، خیابان سعدی رشت؛ ادامه مسیر از طریق تمرین مستقل، تجربه‌کردن و ساخت پروژه‌های وب شخصی.">Started learning at Guilan Maharat training institute, Saadi Street, Rasht. Continuing through independent practice, experimentation and personal web projects.</p></article>
+<article class="resume-block"><h3 data-en="Current focus" data-fa="تمرکز فعلی">Current focus</h3><ul><li data-en="Website design and responsive front-end development" data-fa="طراحی وب‌سایت و توسعه فرانت‌اند واکنش‌گرا">Website design and responsive front-end development</li><li data-en="JavaScript and programming fundamentals" data-fa="جاوااسکریپت و مبانی برنامه‌نویسی">JavaScript and programming fundamentals</li><li data-en="Exploring game development" data-fa="آشنایی با بازی‌سازی">Exploring game development</li></ul></article>
+<article class="resume-block"><h3 data-en="Selected projects" data-fa="پروژه‌های منتخب">Selected projects</h3><ul><li>LM10 — Lionel Messi tribute website</li><li>CR7 — Cristiano Ronaldo tribute website</li></ul></article></div>
+<div class="resume-action"><button class="btn" type="button" onclick="window.print()"><svg class="ui-icon" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg><span data-en="View / print résumé" data-fa="مشاهده / چاپ رزومه">View / print résumé</span></button><a class="btn ghost" href="mailto:amiraryadalirian@gmail.com" data-en="Contact about a project" data-fa="ارتباط درباره پروژه">Contact about a project</a></div>
+<p class="note" data-en="This résumé intentionally avoids claiming years of professional experience, client counts, or advanced expertise that have not been verified." data-fa="در این رزومه عمداً سابقه حرفه‌ای چندساله، تعداد مشتری یا تخصص پیشرفته‌ای که تأیید نشده باشد ادعا نشده است.">This résumé intentionally avoids claiming years of professional experience, client counts, or advanced expertise that have not been verified.</p></section>
+
+<section id="learn"><h2 data-en="Tutorials" data-fa="آموزش‌ها">Tutorials</h2>
+<p class="sub" data-en="One tutorial per language and per operating system, each split into three levels." data-fa="برای هر زبان و هر سیستم‌عامل یک آموزش، در سه سطح جداگانه.">One tutorial per language and per operating system, each split into three levels.</p>
+<div class="grid" id="tut"></div>
+<div class="card" id="panel" hidden></div>
+<p class="note" data-en="Lessons are being written level by level. Linux and Windows will go deepest." data-fa="درس‌ها سطح به سطح در حال نوشتن‌اند. لینوکس و ویندوز عمیق‌تر خواهند بود.">Lessons are being written level by level. Linux and Windows will go deepest.</p></section>
+
+
+<section id="community"><span class="section-kicker">05 / COMMUNITY</span>
+<h2 data-en="Leave a message." data-fa="نظرت رو بنویس.">Leave a message.</h2>
+<p class="sub" data-en="Have a thought, question or suggestion? Send it here. I’ll receive a notification on Telegram." data-fa="نظر، سؤال یا پیشنهادی داری؟ از اینجا بفرست؛ اعلانش در تلگرام برای من ارسال می‌شود.">Have a thought, question or suggestion? Send it here. I’ll receive a notification on Telegram.</p>
+<form class="comment-form" id="comment-form" novalidate>
+<label><span data-en="Your name" data-fa="نام شما">Your name</span><input id="comment-name" name="name" maxlength="60" autocomplete="name" required placeholder="Name" data-en-placeholder="Name" data-fa-placeholder="نام"></label>
+<label><span data-en="Email (optional)" data-fa="ایمیل (اختیاری)">Email (optional)</span><input id="comment-email" name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com"></label>
+<label style="grid-column:1/-1"><span data-en="Your message" data-fa="متن نظر">Your message</span><textarea id="comment-message" name="message" maxlength="1500" required placeholder="Write your message..." data-en-placeholder="Write your message..." data-fa-placeholder="پیامت رو بنویس..."></textarea></label>
+<div class="hp-field" aria-hidden="true"><label>Leave this field empty<input id="comment-website" name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="comment-actions"><button class="btn" type="submit" id="comment-submit" data-en="Send message" data-fa="ارسال نظر">Send message</button><span id="comment-status" role="status" aria-live="polite"></span></div>
+</form><p class="note" data-en="Please don’t include private or sensitive information." data-fa="لطفاً اطلاعات خصوصی یا حساس را در پیام ننویسید.">Please don’t include private or sensitive information.</p>
+</section>
+
+<section id="contact"><h2 data-en="Contact" data-fa="تماس">Contact</h2>
+<p class="sub" data-en="Email is the best way to reach me." data-fa="بهترین راه ارتباط با من ایمیل است.">Email is the best way to reach me.</p>
+<div class="contact-panel"><div><h3 data-en="Have an idea worth building?" data-fa="ایده‌ای برای ساختن داری؟">Have an idea worth building?</h3><p>amiraryadalirian@gmail.com</p></div><div class="cta"><a class="btn icon-btn" href="mailto:amiraryadalirian@gmail.com"><svg class="ui-icon" viewBox="0 0 24 24"><path d="m3 5 9 8 9-8M4 5h16v14H4z"/></svg><span data-en="Send an email" data-fa="ارسال ایمیل">Send an email</span></a><button class="ghost" id="copy" data-en="Copy address" data-fa="کپی آدرس">Copy address</button></div></div></section>
+</main>
+
+<footer><div class="wrap"><span data-en="© 2026 Amirarya Dalirian" data-fa="© ۲۰۲۶ امیراریا دلیریان">© 2026 Amirarya Dalirian</span></div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+var items=[["Python","پایتون"],["JavaScript","جاوااسکریپت"],["C++","C++"],["Java","جاوا"],["C#","C#"],["Go","Go"],["Linux","لینوکس"],["Windows","ویندوز"]];
+var lv=[["Beginner","مبتدی"],["Intermediate","متوسط"],["Professional","حرفه‌ای"]];
+var t=document.getElementById("tut");var cur=null;
+var LES={"0-0":[
+{c:"name = 'Amir'\nprint('Hello, ' + name)",en:["Your first program","print() shows text on the screen. A variable stores a value under a name. Text goes inside quotes."],fa:["اولین برنامه","تابع print() متن را روی صفحه نشان می‌دهد. متغیر یک مقدار را زیر یک نام نگه می‌دارد. متن باید داخل کوتیشن باشد."]},
+{c:"age = 20\nif age >= 18:\n    print('Adult')\nelse:\n    print('Minor')",en:["Making decisions","if runs a block only when its condition is true. else runs when it is not. The indented lines belong to the block."],fa:["تصمیم‌گیری","دستور if فقط وقتی شرط درست باشد بلوک خودش را اجرا می‌کند و else برای حالتی است که شرط درست نباشد. خط‌های تورفته جزو بلوک هستند."]},
+{c:"for i in range(1, 4):\n    print(i)",en:["Repeating work","A for loop repeats a block. range(1, 4) gives 1, 2 and 3, because the end value is not included."],fa:["تکرار کار","حلقه for یک بلوک را تکرار می‌کند. range(1, 4) اعداد ۱ و ۲ و ۳ را می‌دهد، چون عدد پایانی شامل نمی‌شود."]}
+]};
+var Z=function(k,c,a,b,d,e){LES[k]=[{c:c,en:[a,b],fa:[d,e]}]};
+Z("0-1","def square(n):\n    return n * n\nprint([square(x) for x in [1, 2, 3]])","Functions and comprehensions","A function packages reusable logic. A list comprehension builds a new list in a single line.","توابع و لیست‌فشرده","تابع منطق قابل‌استفاده‌مجدد را بسته‌بندی می‌کند. لیست‌فشرده یک لیست جدید را در یک خط می‌سازد.");
+Z("0-2","def timed(f):\n    def w(*a):\n        r = f(*a)\n        print('done')\n        return r\n    return w","Decorators","A decorator wraps a function to add behavior such as timing or logging, without changing its body.","دکوریتور","دکوریتور یک تابع را می‌پوشاند تا رفتاری مثل زمان‌سنجی یا لاگ اضافه کند، بدون اینکه بدنه‌اش عوض شود.");
+Z("1-0","let x = 5;\nconsole.log('x is', x);","Variables and output","let declares a variable. console.log prints values to the browser console.","متغیر و خروجی","let یک متغیر تعریف می‌کند. console.log مقدارها را در کنسول مرورگر چاپ می‌کند.");
+Z("1-1","const n = [1, 2, 3];\nconsole.log(n.map(x => x * 2));","Arrow functions and arrays","Arrow functions are short function syntax. map builds a new array by applying a function to every item.","تابع پیکانی و آرایه‌ها","تابع پیکانی نوشتار کوتاه تابع است. map با اعمال یک تابع روی تک‌تک عضوها آرایه‌ای جدید می‌سازد.");
+Z("1-2","async function get(u) {\n  const r = await fetch(u);\n  return r.json();\n}","async and await","await pauses an async function until a promise settles, so asynchronous code reads like normal code.","async و await","await اجرای تابع async را تا پایان یک promise نگه می‌دارد، پس کد ناهمگام مثل کد معمولی خوانده می‌شود.");
+Z("2-0","#include <iostream>\nint main() {\n  std::cout << 1 + 2;\n}","Your first C++ program","Every program starts in main. std::cout sends output to the screen.","اولین برنامه C++","هر برنامه از تابع main شروع می‌شود. std::cout خروجی را روی صفحه می‌فرستد.");
+Z("2-1","std::vector<int> v{1, 2, 3};\nfor (int& x : v) x *= 2;","Vectors and references","vector is a resizable array. A reference (&) lets the loop change the original items instead of copies.","وکتور و ارجاع","vector آرایه‌ای با اندازه قابل‌تغییر است. ارجاع (&) باعث می‌شود حلقه خود عضوها را تغییر دهد، نه کپی‌شان را.");
+Z("2-2","auto p = std::make_unique<int>(7);\n// memory is freed automatically","Smart pointers and RAII","unique_ptr owns an object and frees it when it goes out of scope, so you avoid manual delete and leaks.","اشاره‌گر هوشمند و RAII","unique_ptr مالک یک شیء است و هنگام خروج از محدوده آزادش می‌کند، پس نیازی به delete دستی نیست و نشتی پیش نمی‌آید.");
+Z("3-0","public class Main {\n  public static void main(String[] a) {\n    System.out.println(1 + 2);\n  }\n}","Your first Java program","Java code lives in classes. The program starts at the main method.","اولین برنامه جاوا","کد جاوا داخل کلاس‌ها نوشته می‌شود. برنامه از متد main شروع می‌شود.");
+Z("3-1","interface Shape { double area(); }\nclass Sq implements Shape {\n  double s;\n  public double area() { return s * s; }\n}","Classes and interfaces","An interface defines what a type can do. A class implements it and supplies the behavior.","کلاس و اینترفیس","اینترفیس مشخص می‌کند یک نوع چه کارهایی می‌تواند بکند. کلاس آن را پیاده‌سازی می‌کند و رفتار را می‌نویسد.");
+Z("3-2","List.of(1, 2, 3).stream()\n  .map(x -> x * 2)\n  .forEach(System.out::println);","Streams","Streams process collections as a pipeline of steps such as map and filter.","استریم‌ها","استریم‌ها مجموعه‌ها را به‌صورت خط لوله‌ای از مرحله‌هایی مثل map و filter پردازش می‌کنند.");
+Z("4-0","int a = 2;\nConsole.WriteLine(a * 3);","Variables and output","C# is statically typed: you declare the type of each variable. Console.WriteLine prints a line.","متغیر و خروجی","C# زبانی با نوع ایستاست: نوع هر متغیر را مشخص می‌کنید. Console.WriteLine یک خط چاپ می‌کند.");
+Z("4-1","class User {\n  public string Name { get; set; }\n}","Classes and properties","A property exposes a field through get and set, so you can control how it is read and changed.","کلاس و پراپرتی","پراپرتی یک فیلد را با get و set در دسترس می‌گذارد تا کنترل کنید چگونه خوانده و تغییر داده شود.");
+Z("4-2","var big = list.Where(x => x > 10).ToList();","LINQ","LINQ lets you filter, sort and transform collections with readable query methods.","LINQ","LINQ اجازه می‌دهد مجموعه‌ها را با متدهای خوانا فیلتر، مرتب و تبدیل کنید.");
+Z("5-0","package main\nfunc main() {\n  println(1 + 2)\n}","Your first Go program","Every Go file starts with a package. The main function in package main is the entry point.","اولین برنامه Go","هر فایل Go با یک package شروع می‌شود. تابع main در package main نقطه شروع برنامه است.");
+Z("5-1","type P struct{ Age int }\nps := []P{{Age: 20}}\nps = append(ps, P{Age: 30})","Structs and slices","A struct groups fields. A slice is a growable list, and append adds items to it.","استراکت و اسلایس","استراکت فیلدها را گروه می‌کند. اسلایس لیستی قابل‌رشد است و append عضو جدید به آن اضافه می‌کند.");
+Z("5-2","ch := make(chan int)\ngo func() { ch <- 42 }()\nprintln(<-ch)","Goroutines and channels","go starts a lightweight concurrent task. A channel passes values safely between tasks.","گوروتین و کانال","go یک وظیفه همزمان سبک اجرا می‌کند. کانال مقدارها را با امنیت بین وظیفه‌ها جابه‌جا می‌کند.");
+Z("6-0","pwd\nls -l\ncd /tmp","Moving around the terminal","pwd shows where you are, ls -l lists files with details, and cd changes the directory.","حرکت در ترمینال","pwd مکان فعلی را نشان می‌دهد، ls -l فایل‌ها را با جزئیات فهرست می‌کند و cd پوشه را عوض می‌کند.");
+Z("6-1","chmod 644 file.txt\ncat log.txt | grep error | wc -l","Permissions and pipes","chmod sets who can read, write or run a file. A pipe (|) sends one command's output into the next.","دسترسی‌ها و پایپ","chmod تعیین می‌کند چه کسی می‌تواند فایل را بخواند، بنویسد یا اجرا کند. پایپ (|) خروجی یک دستور را به دستور بعدی می‌دهد.");
+Z("6-2","systemctl status ssh\njournalctl -u ssh -n 20","Services and logs","systemctl manages services. journalctl reads their logs, which is where you start when something fails.","سرویس‌ها و لاگ‌ها","systemctl سرویس‌ها را مدیریت می‌کند. journalctl لاگ‌هایشان را می‌خواند و وقتی چیزی خراب شود از همان‌جا شروع می‌کنید.");
+Z("7-0","cd %USERPROFILE%\ndir","Command Prompt basics","cd changes the folder and dir lists its contents. %USERPROFILE% is your home folder.","مبانی خط فرمان","cd پوشه را عوض می‌کند و dir محتویاتش را فهرست می‌کند. %USERPROFILE% پوشه شخصی شماست.");
+Z("7-1","Get-Process | Sort-Object CPU -Descending | Select-Object -First 5","PowerShell pipelines","PowerShell passes objects, not text, through the pipeline, so you can sort and filter by property.","پایپ‌لاین در PowerShell","PowerShell به‌جای متن، شیء را از پایپ‌لاین رد می‌کند، پس می‌توانید بر اساس ویژگی‌ها مرتب و فیلتر کنید.");
+Z("7-2","Get-WinEvent -LogName System -MaxEvents 10","Event logs","Windows records system problems in event logs. Reading them is the first step in diagnosing crashes and failures.","لاگ رویدادها","ویندوز مشکلات سیستم را در لاگ رویدادها ثبت می‌کند. خواندنشان اولین قدم برای عیب‌یابی کرش‌ها و خطاهاست.");
+var A=function(k,c,a,b,d,e){LES[k].push({c:c,en:[a,b],fa:[d,e]})};
+A("0-0","s = 'Hello World'\nprint(s.lower())\nprint(s.split())\nprint(s[0:5])","Working with text","Strings have built-in methods: lower() changes case, split() cuts the text into a list of words. Slicing s[0:5] takes characters from index 0 up to, but not including, 5.","کار با متن","رشته‌ها متدهای آماده دارند: lower() حروف را کوچک می‌کند و split() متن را به لیستی از کلمه‌ها تبدیل می‌کند. برش s[0:5] از اندیس ۰ تا قبل از ۵ را برمی‌دارد.");
+A("0-0","fruits = ['apple', 'banana']\nfruits.append('cherry')\nprint(len(fruits), fruits[0])","Lists","A list keeps many values in order. append adds to the end, len counts the items, and indexes start at 0.","لیست‌ها","لیست چند مقدار را به ترتیب نگه می‌دارد. append به انتها اضافه می‌کند، len تعداد را می‌شمارد و اندیس‌ها از ۰ شروع می‌شوند.");
+A("0-0","user = {'name': 'Amir', 'age': 20}\nprint(user['name'])\nuser['city'] = 'Tehran'","Dictionaries","A dictionary stores key and value pairs. You read a value by its key and add a new pair by assigning to a new key.","دیکشنری‌ها","دیکشنری جفت‌های کلید و مقدار را نگه می‌دارد. مقدار را با کلیدش می‌خوانید و با انتساب به یک کلید تازه، جفت جدید اضافه می‌کنید.");
+A("0-0","n = 3\nwhile n > 0:\n    print(n)\n    n -= 1","The while loop","while repeats as long as its condition stays true. Always change something inside the loop, or it will never stop.","حلقه while","while تا زمانی که شرطش درست باشد تکرار می‌کند. همیشه داخل حلقه چیزی را تغییر بده، وگرنه حلقه هیچ‌وقت تمام نمی‌شود.");
+A("0-0","name = input('Name? ')\nprint(f'Hi {name}!')","Input and f-strings","input() reads what the user types. An f-string (f'...') puts variables inside text using curly braces.","ورودی و f-string","input() چیزی را که کاربر تایپ می‌کند می‌خواند. f-string (به شکل f'...') متغیرها را با آکولاد داخل متن می‌گذارد.");
+A("0-1","class Dog:\n    def __init__(self, name):\n        self.name = name\n    def bark(self):\n        return self.name + ' says woof'\nprint(Dog('Rex').bark())","Classes and objects","A class is a blueprint. __init__ runs when an object is created, and self refers to that object, so each dog keeps its own name.","کلاس و شیء","کلاس یک نقشه است. __init__ هنگام ساخت شیء اجرا می‌شود و self به همان شیء اشاره می‌کند، پس هر سگ نام خودش را نگه می‌دارد.");
+A("0-1","try:\n    n = int('abc')\nexcept ValueError:\n    print('Not a number')\nfinally:\n    print('always runs')","Handling errors","try runs risky code. except catches a specific error so the program does not crash. finally runs no matter what.","مدیریت خطا","try کد پرخطر را اجرا می‌کند. except یک خطای مشخص را می‌گیرد تا برنامه کرش نکند. finally در هر حالتی اجرا می‌شود.");
+A("0-1","with open('a.txt', 'w') as f:\n    f.write('hi')\nwith open('a.txt') as f:\n    print(f.read())","Reading and writing files","The with statement opens a file and closes it automatically, even if an error happens. Mode 'w' writes and the default mode reads.","خواندن و نوشتن فایل","دستور with فایل را باز می‌کند و حتی اگر خطایی رخ دهد خودش می‌بندد. حالت 'w' برای نوشتن است و حالت پیش‌فرض برای خواندن.");
+A("0-1","import random\nfrom collections import Counter\nprint(random.randint(1, 6))\nprint(Counter('banana'))","Modules","import brings in code written by others. The standard library already has tools for random numbers, counting, dates, files and much more.","ماژول‌ها","import کدی را که دیگران نوشته‌اند به برنامه می‌آورد. کتابخانه استاندارد برای اعداد تصادفی، شمارش، تاریخ، فایل و خیلی چیزهای دیگر ابزار آماده دارد.");
+A("0-2","def count(n):\n    for i in range(n):\n        yield i\nprint(sum(count(1000000)))","Generators","yield hands out one value at a time instead of building a whole list, so you can process huge data with very little memory.","ژنراتورها","yield هر بار یک مقدار تحویل می‌دهد و کل لیست را نمی‌سازد، پس می‌توانید داده‌های بزرگ را با حافظه‌ی خیلی کم پردازش کنید.");
+A("0-2","def add(a: int, b: int) -> int:\n    return a + b\n\nfrom dataclasses import dataclass\n@dataclass\nclass P:\n    x: int\n    y: int = 0","Type hints and dataclasses","Type hints document what a function expects and returns, and tools like mypy can check them. A dataclass writes __init__ and __repr__ for you.","تایپ‌هینت و دیتاکلاس","تایپ‌هینت مشخص می‌کند تابع چه می‌گیرد و چه برمی‌گرداند و ابزارهایی مثل mypy می‌توانند آن را بررسی کنند. دیتاکلاس __init__ و __repr__ را خودش می‌نویسد.");
+A("0-2","from contextlib import contextmanager\n@contextmanager\ndef tag(n):\n    print('<' + n + '>')\n    yield\n    print('</' + n + '>')\nwith tag('b'):\n    print('hi')","Custom context managers","Code before yield runs when the with block starts and code after it runs when the block ends, which is ideal for setup and cleanup.","کانتکست‌منیجر سفارشی","کد قبل از yield هنگام شروع بلوک with و کد بعد از آن هنگام پایان بلوک اجرا می‌شود، که برای آماده‌سازی و پاک‌سازی عالی است.");
+A("0-2","import asyncio\nasync def job(n):\n    await asyncio.sleep(1)\n    return n\nasync def main():\n    print(await asyncio.gather(job(1), job(2)))\nasyncio.run(main())","asyncio","asyncio runs many waiting tasks together. gather starts both jobs at once, so two one-second jobs finish in about one second.","asyncio","asyncio چند کار منتظر را هم‌زمان اجرا می‌کند. gather هر دو کار را با هم شروع می‌کند، پس دو کار یک‌ثانیه‌ای در حدود یک ثانیه تمام می‌شوند.");
+A("1-0","let n = 7;\nif (n % 2 === 0) console.log('even');\nelse console.log('odd');\nfor (let i = 0; i < 3; i++) console.log(i);","Conditions and loops","Use === to compare values strictly. A for loop has a start, a condition and a step, all in one line.","شرط و حلقه","برای مقایسه‌ی دقیق از === استفاده کن. حلقه for شروع، شرط و گام را در یک خط دارد.");
+A("1-1","const user = {name: 'Amir', age: 20};\nconst {name, age} = user;\nconst copy = {...user, age: 21};","Objects, destructuring and spread","Destructuring pulls properties into variables. The spread operator (...) copies an object and lets you override some fields.","آبجکت، دیستراکچر و اسپرد","دیستراکچرینگ ویژگی‌ها را به متغیر تبدیل می‌کند. عملگر اسپرد (...) آبجکت را کپی می‌کند و اجازه می‌دهد بعضی فیلدها را عوض کنی.");
+A("1-2","function counter() {\n  let c = 0;\n  return () => ++c;\n}\nconst next = counter();\nnext(); next();","Closures","A closure is a function that remembers the variables around it. Here each call to next() sees and updates the same private c.","کلوژر","کلوژر تابعی است که متغیرهای اطرافش را به یاد می‌آورد. اینجا هر بار next() همان c خصوصی را می‌بیند و تغییر می‌دهد.");
+A("1-0","const arr = [1, 2, 3, 4];\nconst doubled = arr.map(x => x * 2);\nconsole.log(doubled);","Arrays and map","An array stores ordered values. map() builds a new array by transforming each item, without changing the original array.","آرایه و map","آرایه مقدارها را به ترتیب نگه می‌دارد. map() با تغییر هر عضو، آرایه‌ای جدید می‌سازد بدون اینکه آرایه اصلی تغییر کند.");
+A("1-1","fetch('/api/data')\n  .then(r => r.json())\n  .then(d => console.log(d))\n  .catch(e => console.error(e));","Promises","then() runs after a promise finishes successfully, chaining steps one after another. catch() handles any error anywhere in that chain.","پرامیس","then() پس از موفقیت یک پرامیس اجرا می‌شود و مراحل را پشت سر هم می‌چیند. catch() هر خطایی در این زنجیره را می‌گیرد.");
+A("1-2","class Animal {\n  constructor(n) { this.name = n; }\n  speak() { return this.name + ' makes a sound'; }\n}\nclass Dog extends Animal {\n  speak() { return this.name + ' barks'; }\n}","Classes and inheritance","extends lets one class build on another. Overriding speak() in Dog replaces the parent's version just for dogs.","کلاس و ارث‌بری","extends اجازه می‌دهد یک کلاس روی کلاس دیگر ساخته شود. بازنویسی speak() در Dog نسخه‌ی والد را فقط برای سگ‌ها جایگزین می‌کند.");
+A("2-0","int nums[5] = {1, 2, 3, 4, 5};\nfor (int i = 0; i < 5; i++) {\n  std::cout << nums[i] << ' ';\n}","Arrays and loops","An array holds a fixed number of values of the same type. A for loop can walk through each index from 0 to size-1.","آرایه و حلقه","آرایه تعداد ثابتی از مقدارهای هم‌نوع را نگه می‌دارد. حلقه for می‌تواند هر اندیس را از ۰ تا اندازه منهی ۱ بپیماید.");
+A("2-1","class Account {\n public:\n  Account(double b) : balance(b) {}\n  void deposit(double a) { balance += a; }\n private:\n  double balance;\n};","Classes and encapsulation","public members form the class's interface. private members like balance are hidden and can only be changed through the class's own methods.","کلاس و کپسوله‌سازی","اعضای public رابط بیرونی کلاس هستند. اعضای private مثل balance پنهان هستند و فقط از طریق متدهای خود کلاس تغییر می‌کنند.");
+A("2-2","std::vector<int> v{5, 3, 1, 4};\nstd::sort(v.begin(), v.end());\nauto it = std::find(v.begin(), v.end(), 4);","STL algorithms","The STL provides ready algorithms like sort and find that work on any container through iterators, instead of writing loops by hand.","الگوریتم‌های STL","STL الگوریتم‌های آماده‌ای مثل sort و find را می‌دهد که روی هر کانتینری از طریق ایتراتور کار می‌کنند، بدون نوشتن حلقه دستی.");
+A("3-0","int[] nums = {1, 2, 3};\nfor (int n : nums) {\n  System.out.println(n);\n}","Arrays and for-each","A for-each loop reads every element of an array or collection in order, without managing an index yourself.","آرایه و for-each","حلقه‌ی for-each تک‌تک عضوهای یک آرایه یا کلکشن را به ترتیب می‌خواند، بدون اینکه نیاز باشد خودت اندیس را مدیریت کنی.");
+A("3-1","List<String> names = new ArrayList<>();\nnames.add('Ali');\nMap<String, Integer> ages = new HashMap<>();\nages.put('Ali', 20);","Collections","ArrayList is a resizable list and HashMap stores key-value pairs; both are far more flexible than a plain fixed-size array.","کلکشن‌ها","ArrayList لیستی با اندازه قابل‌تغییر است و HashMap جفت‌های کلید-مقدار را نگه می‌دارد، هر دو بسیار انعطاف‌پذیرتر از یک آرایه معمولی هستند.");
+A("3-2","class Box<T> {\n  private T value;\n  void set(T v) { value = v; }\n  T get() { return value; }\n}","Generics","Generics let a class work with any type while keeping type safety, so Box<String> and Box<Integer> are each checked at compile time.","جنریک‌ها","جنریک اجازه می‌دهد یک کلاس با هر نوعی کار کند و همزمان ایمنی نوع حفظ شود، پس Box<String> و Box<Integer> هر کدام در زمان کامپایل بررسی می‌شوند.");
+A("4-0","int[] nums = {1, 2, 3};\nforeach (int n in nums) {\n  Console.WriteLine(n);\n}","Arrays and foreach","foreach iterates every element of an array or collection in order, without needing an index variable.","آرایه و foreach","foreach هر عضو یک آرایه یا کلکشن را به ترتیب طی می‌کند، بدون نیاز به متغیر اندیس.");
+A("4-1","try {\n  int[] a = new int[2];\n  Console.WriteLine(a[5]);\n} catch (IndexOutOfRangeException e) {\n  Console.WriteLine('Bad index');\n}","Exception handling","try/catch stops a specific error from crashing the whole program and lets you handle it gracefully instead.","مدیریت استثنا","try/catch از کرش کل برنامه به‌خاطر یک خطای مشخص جلوگیری می‌کند و اجازه می‌دهد به‌جایش آن را مدیریت کنی.");
+A("4-2","async Task<string> GetDataAsync() {\n  await Task.Delay(1000);\n  return 'done';\n}","async and await","An async method runs without blocking the thread. await pauses only that method until the awaited task finishes.","async و await","متد از نوع async بدون مسدودکردن رشته اجرا می‌شود. await فقط همان متد را تا پایان کار منتظرشده متوقف می‌کند.");
+A("5-0","x := 10\nif x > 5 {\n  fmt.Println('big')\n} else {\n  fmt.Println('small')\n}","Variables and conditions",":= declares a variable and infers its type. if/else branches on a condition, with no parentheses needed around it.","متغیر و شرط",":= یک متغیر تعریف می‌کند و نوعش را حدس می‌زند. if/else بر اساس شرط شاخه می‌زند، بدون نیاز به پرانتز دورش.");
+A("5-1","m := map[string]int{'a': 1}\nv, ok := m['b']\nif !ok {\n  fmt.Println('missing')\n}","Maps and the comma-ok idiom","A map stores key-value pairs. Reading with two return values tells you whether the key actually existed in the map.","نگاشت (map) و اصطلاح comma-ok","نگاشت جفت‌های کلید-مقدار را نگه می‌دارد. خواندن با دو مقدار بازگشتی مشخص می‌کند که آیا کلید واقعا در نگاشت وجود داشته یا نه.");
+A("5-2","type Shape interface {\n  Area() float64\n}\nfunc total(shapes []Shape) float64 {\n  var s float64\n  for _, sh := range shapes { s += sh.Area() }\n  return s\n}","Interfaces","An interface defines a set of methods. Any type that implements Area() can be used wherever a Shape is expected, with no explicit declaration needed.","اینترفیس","اینترفیس مجموعه‌ای از متدها را تعریف می‌کند. هر نوعی که Area() را پیاده‌سازی کند بدون اعلام صریح هرجا که Shape لازم است قابل استفاده است.");
+A("6-0","mkdir project\ncp a.txt project/\nmv project newproj\nrm -r newproj","Managing files and folders","mkdir creates a folder, cp copies a file, mv renames or moves it, and rm -r deletes a folder together with everything inside it.","مدیریت فایل و پوشه","mkdir پوشه می‌سازد، cp فایل را کپی می‌کند، mv آن را جابه‌جا یا تغییرنام می‌دهد و rm -r پوشه را به‌همراه هرچه داخلش حذف می‌کند.");
+A("6-1","sudo apt update\nsudo apt install git\nps aux | grep ssh\nkill -9 1234","Packages and processes","apt installs and updates software on Debian-based systems. ps lists running processes and kill stops one by its process ID.","بسته‌ها و پروسه‌ها","apt نرم‌افزار را روی سیستم‌های مبتنی بر دبیان نصب و به‌روز می‌کند. ps پروسه‌های درحال اجرا را فهرست می‌کند و kill یکی را با شناسه‌اش متوقف می‌کند.");
+A("6-2","#!/bin/bash\nfor f in *.log; do\n  echo \"Checking $f\"\ndone\ncrontab -e","Shell scripts and cron","A bash script automates repeated commands in one file. crontab schedules a script to run automatically at fixed times.","اسکریپت شل و cron","اسکریپت bash دستورهای تکراری را در یک فایل خودکار می‌کند. crontab یک اسکریپت را طوری زمانبندی می‌کند تا خودکار اجرا شود.");
+A("7-0","mkdir project\ncopy a.txt project\\\nmove project newproj","Managing files in CMD","mkdir creates a folder, copy duplicates a file, and move renames or relocates it, the same ideas as Linux with different command names.","مدیریت فایل در CMD","mkdir پوشه می‌سازد، copy فایل را کپی می‌کند و move آن را جابه‌جا یا تغییرنام می‌دهد، همان مفاهیم لینوکس با دستورهای متفاوت.");
+A("7-1","Get-ChildItem C:\\Logs -Filter *.log\nSchtasks /Create /SC DAILY /TN Backup /TR backup.bat /ST 09:00","Scheduled tasks","Get-ChildItem lists files matching a filter. Schtasks creates a task that runs a script automatically at a set time every day.","وظایف زمانبندی","Get-ChildItem فایل‌های مطابق با یک فیلتر را فهرست می‌کند. Schtasks وظیفه‌ای می‌سازد که هر روز در زمان مشخصی یک اسکریپت را خودکار اجرا کند.");
+A("7-2","Get-WmiObject Win32_Process | Where-Object {$_.Name -eq 'notepad.exe'} | Stop-Process","WMI and automation","WMI exposes system information as objects. Combined with PowerShell's pipeline, you can find and act on things like running processes automatically.","WMI و اتوماسیون","WMI اطلاعات سیستم را به‌صورت شیء ارائه می‌دهد. با پایپ‌لاین پاورشل می‌توان چیزی مثل پروسه‌های درحال اجرا را پیدا کرد و رویش عمل کرد.");
+A("0-1","python -m venv .venv\n.venv/bin/pip install requests\n.venv/bin/pip freeze","Virtual environments and pip","A virtual environment (venv) gives each project its own packages, so projects never clash. pip installs packages and freeze lists them.","محیط مجازی و pip","محیط مجازی (venv) برای هر پروژه بسته‌های جداگانه می‌سازد تا پروژه‌ها با هم تداخل نکنند. pip بسته‌ها را نصب می‌کند و freeze فهرستشان را می‌دهد.");
+A("0-2","def test_add():\n    assert add(2, 3) == 5\n\n# run with: pytest","Testing with pytest","pytest runs every function whose name starts with test_. If an assert is false, the test fails and shows you why.","تست با pytest","pytest هر تابعی را که نامش با test_ شروع شود اجرا می‌کند. اگر assert نادرست باشد تست شکست می‌خورد و دلیلش را نشان می‌دهد.");
+A("1-0","function add(a, b) {\n  return a + b;\n}\nconsole.log(add(2, 3));","Functions","A function groups code you can reuse. It takes inputs (parameters) and gives back a result with return.","توابع","تابع کدی را که می‌خواهی دوباره استفاده کنی دسته‌بندی می‌کند. ورودی (پارامتر) می‌گیرد و با return نتیجه برمی‌گرداند.");
+A("1-1","const n = [1, 2, 3, 4];\nconst even = n.filter(x => x % 2 === 0);\nconst sum = n.reduce((a, x) => a + x, 0);","filter and reduce","filter keeps the items that pass a test. reduce folds a whole array into one value, like a sum.","filter و reduce","filter عضوهایی را که شرط را رد می‌کنند نگه می‌دارد. reduce کل آرایه را به یک مقدار تبدیل می‌کند، مثل جمع.");
+A("1-2","// math.js\nexport const pi = 3.14;\n// app.js\nimport { pi } from './math.js';","Modules","Modules split code into files. export shares a value and import brings it into another file, which keeps big projects organized.","ماژول‌ها","ماژول‌ها کد را به فایل‌های جدا تقسیم می‌کنند. export یک مقدار را به اشتراک می‌گذارد و import آن را به فایل دیگر می‌آورد و پروژه‌های بزرگ را منظم نگه می‌دارد.");
+A("2-0","int add(int a, int b) {\n  return a + b;\n}\nint main() {\n  return add(2, 3);\n}","Functions","A function has a return type, a name and parameters. Declare it before you call it.","توابع","تابع نوع بازگشتی، نام و پارامتر دارد. قبل از صدا زدنش باید تعریفش کنی.");
+A("2-1","struct Shape {\n  virtual double area() { return 0; }\n};\nstruct Sq : Shape {\n  double s = 2;\n  double area() override { return s * s; }\n};","Inheritance and virtual functions","A derived class extends a base class. virtual makes a call through a base pointer run the derived version, which is polymorphism.","ارث‌بری و توابع virtual","کلاس مشتق کلاس پایه را گسترش می‌دهد. virtual باعث می‌شود صدا زدن از طریق اشاره‌گر پایه، نسخه کلاس مشتق را اجرا کند، یعنی چندریختی.");
+A("2-2","template <typename T>\nT biggest(T a, T b) {\n  return a > b ? a : b;\n}","Templates","A template writes one function or class for many types. The compiler generates the right version for each type you use.","قالب‌ها (Templates)","قالب یک تابع یا کلاس را برای چند نوع می‌نویسد. کامپایلر برای هر نوعی که استفاده کنی نسخه درست را می‌سازد.");
+A("3-0","static int add(int a, int b) {\n  return a + b;\n}\nSystem.out.println(add(2, 3));","Methods","A method is a named block of code inside a class. static methods belong to the class, so you can call them without creating an object.","متدها","متد بلوکی نام‌دار از کد داخل کلاس است. متدهای static به خود کلاس تعلق دارند و بدون ساختن شیء قابل صدا زدن هستند.");
+A("3-1","try {\n  int x = Integer.parseInt('abc');\n} catch (NumberFormatException e) {\n  System.out.println('Bad number');\n}","Exceptions","try and catch handle errors at runtime. Catch the specific exception you expect, not a broad one.","استثناها","try و catch خطاهای زمان اجرا را مدیریت می‌کنند. استثنای مشخصی را که انتظار داری بگیر، نه یک استثنای کلی.");
+A("3-2","ExecutorService ex = Executors.newFixedThreadPool(2);\nex.submit(() -> System.out.println('task'));\nex.shutdown();","Concurrency with executors","An executor runs tasks on a pool of threads, which is safer and cheaper than creating threads by hand.","همروندی با Executor","Executor وظیفه‌ها را روی مجموعه‌ای از رشته‌ها اجرا می‌کند و از ساخت دستی رشته‌ها امن‌تر و ارزان‌تر است.");
+A("4-0","static int Add(int a, int b) {\n  return a + b;\n}\nConsole.WriteLine(Add(2, 3));","Methods","A method groups code under a name. It declares a return type and parameters, and return sends the result back.","متدها","متد کد را زیر یک نام گروه‌بندی می‌کند. نوع بازگشتی و پارامترها را اعلام می‌کند و return نتیجه را برمی‌گرداند.");
+A("4-1","var nums = new List<int> { 1, 2 };\nnums.Add(3);\nConsole.WriteLine(nums.Count);","Lists","List<T> is a resizable, type-safe collection. Add appends an item and Count tells you how many there are.","لیست‌ها","List<T> مجموعه‌ای با اندازه قابل‌تغییر و ایمن از نظر نوع است. Add عضو اضافه می‌کند و Count تعداد را می‌دهد.");
+A("4-2","class Service {\n  readonly ILogger log;\n  public Service(ILogger l) { log = l; }\n}","Dependency injection","Instead of creating its own helpers, a class receives them through its constructor. This makes code easy to test and replace.","تزریق وابستگی","به‌جای اینکه کلاس خودش ابزارهایش را بسازد، آن‌ها را از طریق سازنده می‌گیرد. این کار تست و جایگزینی کد را آسان می‌کند.");
+A("5-0","func add(a, b int) int {\n  return a + b\n}\nfor i := 0; i < 3; i++ {\n  println(add(i, 1))\n}","Functions and loops","In Go the type comes after the name. Go has only one loop keyword, for, and it covers every kind of loop.","توابع و حلقه","در Go نوع بعد از نام می‌آید. Go فقط یک کلمه کلیدی حلقه دارد، for، که همه نوع حلقه را پوشش می‌دهد.");
+A("5-1","v, err := strconv.Atoi(s)\nif err != nil {\n  return err\n}","Error handling","Go returns errors as normal values. You check err right after the call instead of using exceptions.","مدیریت خطا","Go خطاها را مثل مقدار عادی برمی‌گرداند. به‌جای استثنا، درست بعد از صدا زدن تابع err را بررسی می‌کنی.");
+A("5-2","var wg sync.WaitGroup\nwg.Add(1)\ngo func() {\n  defer wg.Done()\n}()\nwg.Wait()","Waiting for goroutines","A WaitGroup counts running goroutines. Wait blocks until every one calls Done, and defer makes sure Done always runs.","منتظر ماندن برای گوروتین‌ها","WaitGroup گوروتین‌های در حال اجرا را می‌شمارد. Wait تا زمانی که همه Done را صدا بزنند منتظر می‌ماند و defer تضمین می‌کند Done همیشه اجرا شود.");
+A("6-0","cat notes.txt\nhead -n 5 notes.txt\nless notes.txt","Reading files","cat prints a whole file, head shows the first lines and less lets you scroll through a long file.","خواندن فایل‌ها","cat کل فایل را چاپ می‌کند، head چند خط اول را نشان می‌دهد و less اجازه می‌دهد فایل طولانی را ورق بزنی.");
+A("6-1","grep -rn 'error' /var/log\nfind . -name '*.txt'","Searching text and files","grep searches inside files for a pattern, and find searches for files by name or type.","جست‌وجوی متن و فایل","grep داخل فایل‌ها دنبال یک الگو می‌گردد و find فایل‌ها را بر اساس نام یا نوع پیدا می‌کند.");
+A("6-2","ssh-keygen -t ed25519\nssh-copy-id user@server\nsudo ufw allow 22","SSH keys and firewall","Key-based SSH login is safer than passwords. ufw opens only the ports your server really needs.","کلید SSH و فایروال","ورود با کلید SSH از رمز عبور امن‌تر است. ufw فقط پورت‌هایی را که سرورت واقعاً لازم دارد باز می‌کند.");
+A("7-0","dir /s *.txt\ntype notes.txt\nmore notes.txt","Finding and reading files","dir /s searches subfolders too, type prints a file's text and more shows it one page at a time.","پیدا کردن و خواندن فایل","dir /s زیرپوشه‌ها را هم می‌گردد، type متن فایل را چاپ می‌کند و more آن را صفحه‌به‌صفحه نشان می‌دهد.");
+A("7-1","ipconfig /all\nping 8.8.8.8\ntracert example.com","Network troubleshooting","ipconfig shows your network settings, ping tests reachability and tracert shows each hop on the way to a destination.","عیب‌یابی شبکه","ipconfig تنظیمات شبکه را نشان می‌دهد، ping دسترسی را می‌سنجد و tracert هر گام تا مقصد را نشان می‌دهد.");
+A("7-2","winget list\nwinget upgrade --all\nsfc /scannow","Packages and system repair","winget installs and updates apps from the command line. sfc /scannow checks Windows system files and repairs damaged ones.","بسته‌ها و تعمیر سیستم","winget برنامه‌ها را از خط فرمان نصب و به‌روز می‌کند. sfc /scannow فایل‌های سیستمی ویندوز را بررسی و فایل‌های خراب را تعمیر می‌کند.");
+function render(){var p=document.getElementById("panel");
+document.querySelectorAll(".lv button").forEach(function(b){b.className=cur&&b.getAttribute("data-k")===cur[0]+"-"+cur[1]?"on":""});
+if(!cur){p.hidden=true;return}
+p.hidden=false;p.textContent="";var i=lang==="fa"?1:0;
+var h=document.createElement("h3");h.textContent=items[cur[0]][i]+" - "+lv[cur[1]][i];p.appendChild(h);
+var ls=LES[cur[0]+"-"+cur[1]];
+if(!ls){var m=document.createElement("p");m.textContent=i?"درس‌های این سطح در حال نوشتن است.":"Lessons for this level are being written.";p.appendChild(m);return}
+ls.forEach(function(x){var tx=i?x.fa:x.en;var h4=document.createElement("h4");h4.textContent=tx[0];var q=document.createElement("p");q.textContent=tx[1];var pre=document.createElement("pre");pre.textContent=x.c;p.appendChild(h4);p.appendChild(q);p.appendChild(pre)})}
+items.forEach(function(it,ii){var c=document.createElement("div");c.className="card";
+var h=document.createElement("h3");h.setAttribute("data-en",it[0]);h.setAttribute("data-fa",it[1]);c.appendChild(h);
+var d=document.createElement("div");d.className="lv";
+lv.forEach(function(l,li){var s=document.createElement("button");s.type="button";s.setAttribute("data-en",l[0]);s.setAttribute("data-fa",l[1]);s.setAttribute("data-k",ii+"-"+li);s.onclick=function(){cur=[ii,li];render();document.getElementById("panel").scrollIntoView({behavior:"smooth",block:"nearest"})};d.appendChild(s)});
+c.appendChild(d);t.appendChild(c)});
+var lang="en";
+try{lang=localStorage.getItem("lang")||"en"}catch(e){}
+function apply(){
+document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+document.querySelectorAll("[data-en]").forEach(function(e){e.textContent=e.getAttribute("data-"+lang)});
+document.querySelectorAll("[data-en-placeholder]").forEach(function(e){e.placeholder=e.getAttribute("data-"+lang+"-placeholder")||e.getAttribute("data-en-placeholder")});
+document.getElementById("lang").textContent=lang==="fa"?"English":"فارسی";
+document.title=lang==="fa"?"امیراریا دلیریان":"Amirarya Dalirian";
+}
+document.getElementById("lang").onclick=function(){lang=lang==="en"?"fa":"en";try{localStorage.setItem("lang",lang)}catch(e){}apply()};
+document.getElementById("copy").onclick=function(){var b=this;
+try{navigator.clipboard.writeText("amiraryadalirian@gmail.com")}catch(e){}
+b.textContent=lang==="fa"?"کپی شد":"Copied";setTimeout(apply,1500)};
+var top=document.getElementById("top");
+top.onclick=function(){window.scrollTo({top:0})};
+window.addEventListener("scroll",function(){top.style.display=window.scrollY>500?"block":"none"});
+document.querySelectorAll(".chips button").forEach(function(b){b.onclick=function(){cur=[+b.getAttribute("data-s"),0];render();document.getElementById("panel").scrollIntoView({behavior:"smooth",block:"start"})}});
+var hero=document.querySelector(".hero");
+var sy=document.createElement("div");sy.className="syms";sy.setAttribute("aria-hidden","true");
+"{ }|</>|;|=>|#|[ ]|( )|&&|01|::|//|!=|fn|<T>|0x|*".split("|").forEach(function(s,i){var e=document.createElement("span");e.textContent=s;e.style.left=((i*37+6)%90)+"%";e.style.top=((i*53+9)%86)+"%";e.style.fontSize=(22+(i*7)%28)+"px";e.style.animationDelay=(-i*0.7)+"s";sy.appendChild(e)});
+hero.insertBefore(sy,hero.firstChild);
+var st=document.createElement("div");st.className="stickers";
+[["</> learning by building","</> یادگیری با ساختن"],["{ } web design","{ } طراحی وب"],["# creative coding","# کدنویسی خلاق"],["=> always learning","=> همیشه در حال یادگیری"]].forEach(function(x){var e=document.createElement("span");e.setAttribute("data-en",x[0]);e.setAttribute("data-fa",x[1]);st.appendChild(e)});
+hero.querySelector(".cta").parentNode.appendChild(st);
+var W0=document.querySelector(".stage .web");
+function mkS(el,list,seed){var d=document.createElement("div");d.className="syms";d.setAttribute("aria-hidden","true");list.split("|").forEach(function(s,i){var e=document.createElement("span");e.textContent=s;e.style.left=((i*41+seed)%88)+"%";e.style.top=((i*29+seed*2)%80)+"%";e.style.fontSize=(20+(i*9+seed)%24)+"px";e.style.animationDelay=(-i*0.9)+"s";d.appendChild(e)});el.insertBefore(d,el.firstChild)}
+function mkW(el,c){
+  if(!el) return;
+  var w;
+  if(W0){
+    w=W0.cloneNode(true);
+  }else{
+    // The upgraded avatar hero no longer contains the old .stage .web SVG.
+    // Build a lightweight decorative web locally instead of cloning a missing node.
+    w=document.createElementNS("http://www.w3.org/2000/svg","svg");
+    w.setAttribute("viewBox","0 0 160 160");
+    w.setAttribute("width","110");
+    w.setAttribute("height","110");
+    w.setAttribute("aria-hidden","true");
+    w.setAttribute("focusable","false");
+    var g=document.createElementNS("http://www.w3.org/2000/svg","g");
+    g.setAttribute("fill","none");
+    g.setAttribute("stroke","currentColor");
+    g.setAttribute("stroke-width","1.2");
+    var rays=document.createElementNS("http://www.w3.org/2000/svg","path");
+    rays.setAttribute("d","M0 0L160 0M0 0L150 55M0 0L115 115M0 0L55 150M0 0L0 160");
+    var arcs=document.createElementNS("http://www.w3.org/2000/svg","path");
+    arcs.setAttribute("d","M40 0Q32 32 0 40M80 0Q64 64 0 80M120 0Q96 96 0 120M160 0Q128 128 0 160");
+    g.appendChild(rays);g.appendChild(arcs);w.appendChild(g);
+  }
+  w.setAttribute("class","web "+c);
+  el.insertBefore(w,el.firstChild);
+}
+function mkT(el,arr){var d=document.createElement("div");d.className="stickers";arr.forEach(function(x){var e=document.createElement("span");e.setAttribute("data-en",x[0]);e.setAttribute("data-fa",x[1]);d.appendChild(e)});el.appendChild(d)}
+var SY={about:["//|{ }|;|=>|01|::|#|fn",5],skills:["fn|<T>|#|( )|0x|&&|[ ]",11],projects:["</>|[ ]|!=|*|{ }|;|::",17],learn:["def|let|int|go|sh|ps|=>|//",23],contact:["@|;|=>|</>|{ }|//",29]};
+Object.keys(SY).forEach(function(k,n){var s=document.getElementById(k);mkS(s,SY[k][0],SY[k][1]);mkW(s,n%2?"":"r")});
+mkT(document.getElementById("about"),[["</> 15 years old","</> ۱۵ ساله"],["{ } web design","{ } طراحی وب"],["// game development","// بازی‌سازی"],["# always learning","# همیشه در حال یادگیری"]]);
+mkT(document.getElementById("skills"),[["# click a skill to open its tutorial","# روی یک مهارت بزن تا آموزشش باز شود"]]);
+mkT(document.querySelector("#projects .empty"),[["// projects appear here","// پروژه‌ها اینجا نمایش داده می‌شوند"],["{ } upload coming soon","{ } آپلود به‌زودی"]]);
+mkT(document.getElementById("learn"),[["# 8 topics","# ۸ موضوع"],["=> 3 levels each","=> هر کدام ۳ سطح"],["// EN + FA","// انگلیسی + فارسی"]]);
+mkT(document.getElementById("contact"),[["@ amiraryadalirian@gmail.com","@ amiraryadalirian@gmail.com"],["=> let’s build something","=> بیا چیزی بسازیم"]]);
+var ep=document.querySelector("#projects .empty p");ep.setAttribute("data-en","More projects will be added here.");ep.setAttribute("data-fa","پروژه‌های بیشتر اینجا اضافه می‌شوند.");
+var ft=document.querySelector("footer");mkS(ft,"{ }|//|;|</>",3);
+mkT(ft.querySelector(".wrap"),[["</> made by Amirarya","</> ساخته‌شده توسط امیراریا"]]);
+var th=document.getElementById("theme"),mode=null;
+try{mode=localStorage.getItem("theme")}catch(e){}
+if(mode!=="dark"&&mode!=="light"){mode=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}
+function setTheme(m){mode=m;document.documentElement.setAttribute("data-theme",m);th.textContent=m==="dark"?"☀":"☾";th.title=m==="dark"?"Light mode":"Dark mode"}
+th.onclick=function(){var n=mode==="dark"?"light":"dark";setTheme(n);try{localStorage.setItem("theme",n)}catch(e){}};
+setTheme(mode);
+var bw=document.getElementById("bw"),bold=false;
+function setBold(on){if(on&&pink){pink=false;pk.setAttribute("aria-pressed","false");try{localStorage.setItem("pink","0")}catch(e){}}if(on&&mix){mix=false;mx.setAttribute("aria-pressed","false");try{localStorage.setItem("mix","0")}catch(e){}}bold=on;if(on)document.documentElement.setAttribute("data-theme","bold");else setTheme(mode);bw.setAttribute("aria-pressed",on?"true":"false");try{localStorage.setItem("bold",on?"1":"0")}catch(e){}}
+bw.onclick=function(){setBold(!bold)};
+th.addEventListener("click",function(){bold=false;bw.setAttribute("aria-pressed","false");try{localStorage.setItem("bold","0")}catch(e){}});
+try{if(localStorage.getItem("bold")==="1")setBold(true)}catch(e){}
+var pk=document.getElementById("pk"),pink=false;
+function setPink(on){pink=on;if(on){if(mix){mix=false;mx.setAttribute("aria-pressed","false");try{localStorage.setItem("mix","0")}catch(e){}}bold=false;bw.setAttribute("aria-pressed","false");document.documentElement.setAttribute("data-theme","pink")}else setTheme(mode);pk.setAttribute("aria-pressed",on?"true":"false");try{localStorage.setItem("pink",on?"1":"0");if(on)localStorage.setItem("bold","0")}catch(e){}}
+pk.onclick=function(){setPink(!pink)};
+th.addEventListener("click",function(){pink=false;pk.setAttribute("aria-pressed","false");try{localStorage.setItem("pink","0")}catch(e){}});
+try{if(localStorage.getItem("pink")==="1"&&!bold)setPink(true)}catch(e){}
+var mx=document.getElementById("mx"),mix=false;
+function setMix(on){mix=on;if(on){bold=false;pink=false;bw.setAttribute("aria-pressed","false");pk.setAttribute("aria-pressed","false");document.documentElement.setAttribute("data-theme","mix")}else setTheme(mode);mx.setAttribute("aria-pressed",on?"true":"false");try{localStorage.setItem("mix",on?"1":"0");if(on){localStorage.setItem("bold","0");localStorage.setItem("pink","0")}}catch(e){}}
+mx.onclick=function(){setMix(!mix)};
+th.addEventListener("click",function(){mix=false;mx.setAttribute("aria-pressed","false");try{localStorage.setItem("mix","0")}catch(e){}});
+try{if(localStorage.getItem("mix")==="1"&&!bold&&!pink)setMix(true)}catch(e){}
+var _a=apply;apply=function(){_a();render()};
+apply();
+})();
+
+// Signature interaction layer: reveal on scroll, icon consistency and safe motion preferences.
+(function(){
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const revealTargets=document.querySelectorAll('section, .card, .skill-group, .fact, .resume-block, .contact-panel');
+ revealTargets.forEach((el,i)=>{el.classList.add('reveal');if(i%4)el.classList.add('reveal-delay-'+(i%4));});
+ if('IntersectionObserver' in window && !reduced){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');io.unobserve(entry.target)}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});revealTargets.forEach(el=>io.observe(el));}else revealTargets.forEach(el=>el.classList.add('is-visible'));
+ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const target=document.querySelector(a.getAttribute('href'));if(target)target.classList.add('is-visible')}));
+})();
+
+// Community form: notifications are delivered by the Cloudflare Worker.
+(function(){
+ const WORKER_URL = 'https://holy-mountain-c312.amiraryadalirian1392.workers.dev'; // Replace after deploying the Worker.
+ const form=document.getElementById('comment-form'); if(!form) return;
+ const status=document.getElementById('comment-status'); const submit=document.getElementById('comment-submit');
+ form.addEventListener('submit',async function(ev){
+  ev.preventDefault();
+  const name=document.getElementById('comment-name').value.trim();
+  const email=document.getElementById('comment-email').value.trim();
+  const message=document.getElementById('comment-message').value.trim();
+  const website=document.getElementById('comment-website').value.trim();
+  if(website) return;
+  if(name.length<2 || message.length<3){status.textContent=document.documentElement.dir==='rtl'?'نام و متن نظر را کامل وارد کن.':'Please enter your name and a message.';return;}
+  if(message.length>1500){status.textContent=document.documentElement.dir==='rtl'?'متن نظر بیش از حد طولانی است.':'Your message is too long.';return;}
+  if(WORKER_URL.includes('YOUR-WORKER')){status.textContent=document.documentElement.dir==='rtl'?'اتصال سرور هنوز تنظیم نشده است.':'The comment service has not been configured yet.';return;}
+  submit.disabled=true; status.textContent=document.documentElement.dir==='rtl'?'در حال ارسال...':'Sending...';
+  try{
+   const response=await fetch(WORKER_URL+'/api/comments',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,email,message,website})});
+   const data=await response.json().catch(()=>({}));
+   if(!response.ok || !data.ok) throw new Error(data.error||'Request failed');
+   form.reset(); status.textContent=document.documentElement.dir==='rtl'?'پیام ارسال شد؛ ممنون!':'Message sent. Thank you!';
+  }catch(err){console.error('Comment submission failed:',err);status.textContent=document.documentElement.dir==='rtl'?'ارسال انجام نشد؛ کمی بعد دوباره تلاش کن.':'Could not send. Please try again later.';}
+  finally{submit.disabled=false;}
+ });
+})();
+
+</script>
+</body>
+</html>
