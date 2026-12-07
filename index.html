@@ -143,6 +143,122 @@ section{padding:94px 0;border-top:1px solid var(--line)}section h2{font-size:cla
 #community .hp-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 @media(max-width:620px){#community .comment-form{grid-template-columns:1fr}#community textarea,#community .comment-actions{grid-column:1}}
 
+
+/* Optional glossy navy palette. The community comments retain their original maroon palette. */
+:root[data-palette="navy"]{--maroon:#4b9de8;--maroon-d:#123d70;--accent:#70c4ff;--gold:#a9dfff;--bg:#071426;--card:#0d2038;--tint:#132e4d;--ink:#edf7ff;--mute:#a9c1d8;--line:#294765;--surface:rgba(160,205,245,.055);--shadow:0 24px 70px rgba(0,0,0,.38);color-scheme:dark}
+:root[data-palette="navy"] body{background-image:radial-gradient(ellipse at 10% 5%,rgba(35,119,199,.25),transparent 36%),radial-gradient(ellipse at 92% 38%,rgba(76,166,235,.13),transparent 32%),linear-gradient(135deg,transparent 0 49.8%,rgba(255,255,255,.025) 50%,transparent 50.2%)}
+:root[data-palette="navy"] .hero:before{background:radial-gradient(ellipse,rgba(49,139,220,.22),transparent 65%)}
+:root[data-palette="navy"] .hero h1{background:linear-gradient(120deg,var(--ink) 15%,#8bcfff 72%,#d1eaff)}
+:root[data-palette="navy"] .stage{background:linear-gradient(145deg,#183d63,#071426 70%);border-color:#3974a8;box-shadow:0 24px 70px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.12)}
+:root[data-palette="navy"] .stage:before,:root[data-palette="navy"] .stage:after{border-color:rgba(133,198,248,.22)}
+:root[data-palette="navy"] .stage-label{color:#dceeff}:root[data-palette="navy"] .stage-label b{color:#8bcfff}
+:root[data-palette="navy"] .syms span{color:#8bcfff}
+:root[data-palette="navy"] .btn{background:linear-gradient(125deg,#174f83,#287fc1 55%,#64b8ef);box-shadow:0 10px 28px rgba(31,119,190,.28),inset 0 1px 0 rgba(255,255,255,.28)}
+:root[data-palette="navy"] .card:hover{border-color:#579bd0}
+:root[data-palette="navy"] .skill-group .iconbox{background:rgba(75,157,232,.16)}
+:root[data-palette="navy"] .proj-visual{background:radial-gradient(circle at 65% 40%,#347fba77,transparent 36%),linear-gradient(135deg,#183d63,#071426)}
+:root[data-palette="navy"] .contact-panel{background:linear-gradient(120deg,rgba(75,157,232,.16),transparent)}
+/* Keep the comments UI visually identical in both palettes. */
+#community{--maroon:#8f183b;--maroon-d:#4b1027;--accent:#f05b78;--gold:#e7b66a;--bg:#100b10;--card:#191219;--tint:#241720;--ink:#f7eff2;--mute:#b9a5ae;--line:#382632;--surface:rgba(255,255,255,.035)}
+.palette-toggle{white-space:nowrap;font-size:12px;padding:8px 11px!important;border-color:var(--line)!important;background:var(--surface)!important;color:var(--ink)!important}
+:root[data-palette="navy"] .palette-toggle{border-color:#4b9de8!important;background:linear-gradient(135deg,#153f68,#0b2744)!important;color:#eaf6ff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 5px 16px rgba(0,0,0,.2)}
+@media(max-width:850px){.palette-toggle{font-size:11px;padding:7px 9px!important}}
+
+
+/* ARYA.P CINEMATIC REDESIGN — visual-only override layer; original HTML and JS preserved */
+:root{
+ --bg:#080910;--card:#11131f;--tint:#191827;--ink:#f7f5fa;--mute:#aaa8b8;
+ --line:rgba(184,155,190,.19);--maroon:#ed2448;--maroon-d:#8d102f;
+ --accent:#ff405e;--gold:#e7b66a;--surface:rgba(255,255,255,.045);
+ --radius:19px;--shadow:0 24px 70px rgba(0,0,0,.42);
+ color-scheme:dark
+}
+:root[data-theme="dark"]{--bg:#080910;--card:#11131f;--tint:#191827;--ink:#f7f5fa;--mute:#aaa8b8;--line:rgba(184,155,190,.19);--maroon:#ed2448;--accent:#ff405e;color-scheme:dark}
+:root[data-theme="light"]{--bg:#f4f3f7;--card:#fff;--tint:#eae8f0;--ink:#171522;--mute:#666477;--line:rgba(60,40,75,.16);--maroon:#c51d40;--accent:#e52a4d;--surface:rgba(50,30,70,.045);color-scheme:light}
+html{scroll-padding-top:96px}
+body{background-color:var(--bg);background-image:radial-gradient(ellipse at 86% 9%,rgba(151,18,55,.24),transparent 30%),radial-gradient(ellipse at 8% 48%,rgba(34,40,93,.19),transparent 34%),linear-gradient(180deg,rgba(8,9,16,.0),rgba(8,9,16,.16));background-attachment:fixed}
+.wrap{max-width:1510px;padding-inline:clamp(20px,4.2vw,68px)}
+header{position:sticky;top:10px;margin:10px auto 0;width:calc(100% - 32px);max-width:1510px;border:1px solid var(--line);border-radius:24px;background:rgba(9,10,18,.78);backdrop-filter:blur(24px) saturate(145%);box-shadow:0 14px 42px rgba(0,0,0,.22)}
+header>.wrap{max-width:none;padding-inline:clamp(14px,2vw,30px)}
+nav{height:68px;gap:clamp(5px,1.3vw,20px);overflow:visible}
+nav .brand{gap:12px;color:#fff;font-size:17px;letter-spacing:.015em}
+.brand-mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#ff3859,#a90d35);box-shadow:0 8px 26px rgba(237,36,72,.28)}
+.brand-mark svg{width:29px;height:29px}
+nav a.l{color:#d5d1dc;font-size:14px;padding:8px 14px;border-radius:999px;transition:background .22s,color .22s,transform .22s}
+nav a.l:hover{background:rgba(237,36,72,.15);color:#fff;transform:translateY(-1px)}
+button,.btn{border-radius:999px;padding:12px 21px;font-weight:700;letter-spacing:.005em;transition:transform .24s,box-shadow .24s,background .24s,border-color .24s}
+.btn{background:linear-gradient(110deg,#ff304f,#bd123b);border:1px solid rgba(255,110,132,.35);box-shadow:0 9px 28px rgba(237,36,72,.23)}
+.btn:hover,button:hover{transform:translateY(-3px);box-shadow:0 13px 32px rgba(237,36,72,.3)}
+.btn.ghost,button.ghost{border:1px solid rgba(221,184,199,.28);background:rgba(255,255,255,.025);color:var(--ink)}
+#theme{width:54px;height:42px;padding:0;display:grid;place-items:center;border-radius:999px}
+#lang{padding:9px 13px}
+.hero{min-height:600px;min-height:min(76vh,760px);grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:3vw;padding:clamp(54px,7vw,100px) 0 70px;align-items:center}
+.hero:before{inset:2% -10% -4% 18%;background:radial-gradient(ellipse,rgba(183,20,59,.2),transparent 64%);filter:blur(48px)}
+.hero .eyebrow{display:inline-flex;padding:8px 15px;border:1px solid rgba(237,36,72,.36);border-radius:999px;background:rgba(237,36,72,.09);font-size:11px;letter-spacing:.12em;color:#ff8296;margin-bottom:23px}
+.hero .eyebrow:before{width:8px;height:8px;border-radius:50%;box-shadow:0 0 13px #ff405e;background:#ff405e}
+.hero h1{max-width:780px;font-size:clamp(3.1rem,6.2vw,6.4rem);line-height:.99;letter-spacing:-.065em;background:linear-gradient(180deg,#fff 5%,#f3dfe5 55%,#ff405e 112%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:560px;color:#c0bdca;font-size:clamp(1rem,1.35vw,1.16rem);line-height:1.75;margin:23px 0 27px}
+.hero .cta{gap:14px}
+.hero .hero-meta{color:#9996a8}
+.hero .hero-meta svg{color:#ff536d}
+.hero .stickers{gap:9px;margin-top:27px}
+.hero .stickers span{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.13);color:#c6c1ce;border-radius:999px;box-shadow:none;padding:7px 12px;font-size:11px}
+.stage{height:clamp(370px,39vw,540px);width:100%;max-width:620px;margin-inline:auto;border:0;border-radius:30px;background:radial-gradient(ellipse at 54% 54%,rgba(126,21,56,.36),transparent 54%),linear-gradient(145deg,rgba(20,18,31,.18),rgba(8,9,16,.02));box-shadow:none;overflow:hidden;isolation:isolate}
+.stage:before{width:clamp(190px,23vw,300px);height:clamp(190px,23vw,300px);border:1px solid rgba(255,255,255,.34);border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff 0%,#d7c8e8 4%,#70617f 12%,#171727 37%,#070811 69%,#4c1230 100%);box-shadow:inset -22px -25px 48px rgba(0,0,0,.8),inset 12px 10px 24px rgba(255,255,255,.24),0 0 55px rgba(237,36,72,.26),0 25px 75px rgba(0,0,0,.6);z-index:1}
+.stage:after{width:clamp(310px,38vw,490px);height:clamp(115px,14vw,180px);border:3px solid rgba(245,73,111,.88);border-left-color:rgba(255,255,255,.48);border-right-color:rgba(255,255,255,.18);border-radius:50%;border-style:solid;box-shadow:0 0 16px rgba(237,36,72,.35),inset 0 0 15px rgba(237,36,72,.18);transform:translate(-50%,-50%) rotate(-24deg);animation:aryaOrbit 22s linear infinite;z-index:2}
+.avatar-wrap,.avatar-glow{display:none!important}
+.stage-label{left:18px;right:18px;bottom:15px;color:#aaa5b7;font-size:10px;letter-spacing:.12em;z-index:3}
+.stage-label b{color:#ff657d}
+@keyframes aryaOrbit{to{transform:translate(-50%,-50%) rotate(336deg)}}
+.syms span{color:#ff4968;opacity:.09}
+section{padding:clamp(66px,7vw,100px) 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(2rem,3.8vw,3.25rem);letter-spacing:-.045em;color:var(--ink)}
+section h2:after{width:48px;height:3px;background:linear-gradient(90deg,#ff304f,#a70f38)}
+.sub{color:var(--mute);max-width:760px}
+.grid{gap:20px}
+.card,.skill-group,.resume-block{background:linear-gradient(145deg,rgba(24,22,36,.94),rgba(14,14,24,.94));border:1px solid rgba(198,151,174,.19);border-radius:20px;box-shadow:0 14px 38px rgba(0,0,0,.19);transition:transform .28s,border-color .28s,box-shadow .28s}
+.card{padding:24px}
+.card:hover,.skill-group:hover{transform:translateY(-6px);border-color:rgba(255,65,99,.58);box-shadow:0 22px 50px rgba(0,0,0,.32),0 0 28px rgba(237,36,72,.08)}
+.card h3,.proj h3{color:#f7f2f5}
+.proj p,.skill-group p,.resume-block p,.resume-block li{color:#aaa7b7}
+.proj-visual{height:170px;border-radius:15px;background:radial-gradient(circle at 68% 32%,rgba(237,36,72,.45),transparent 38%),linear-gradient(135deg,#171b30,#140d18 65%,#310e25);border:1px solid rgba(255,255,255,.08)}
+.proj-visual:after{border-color:rgba(255,255,255,.18)}
+.project-index,.section-kicker{color:#ff637d}
+.tags span{background:rgba(237,36,72,.08);border-color:rgba(237,36,72,.2);color:#ff9bad}
+.skill-group,.resume-block{padding:24px}
+.skill-group .iconbox{background:rgba(237,36,72,.13);color:#ff657d}
+.chips button{border:1px solid rgba(198,151,174,.2);background:rgba(255,255,255,.035);color:#e8e3ec;border-radius:12px}
+.chips button:hover,.lv button:hover,.lv button.on{background:#d91d43;color:#fff;border-color:#f34b68}
+.empty{border:1px dashed rgba(198,151,174,.28);background:rgba(255,255,255,.025);border-radius:20px;color:#aaa7b7}
+.contact-panel{border-color:rgba(237,36,72,.28);background:linear-gradient(110deg,rgba(150,16,53,.2),rgba(255,255,255,.02));border-radius:22px}
+footer{border-color:var(--line);color:#8e8a9b}
+#top{background:#d91d43;border:1px solid #ff647b;box-shadow:0 8px 24px rgba(237,36,72,.25)}
+:root[data-theme="light"] body{background-image:radial-gradient(ellipse at 86% 9%,rgba(197,29,64,.12),transparent 30%),radial-gradient(ellipse at 8% 48%,rgba(34,40,93,.07),transparent 34%)}
+:root[data-theme="light"] header{background:rgba(248,247,251,.84)}
+:root[data-theme="light"] nav .brand{color:#201b2b}
+:root[data-theme="light"] nav a.l{color:#555064}
+:root[data-theme="light"] .hero p,:root[data-theme="light"] .hero .hero-meta{color:#625e70}
+:root[data-theme="light"] .card,:root[data-theme="light"] .skill-group,:root[data-theme="light"] .resume-block{background:linear-gradient(145deg,#fff,#f4f0f5);border-color:rgba(60,40,75,.14)}
+:root[data-theme="light"] .card h3,:root[data-theme="light"] .proj h3{color:#211b2c}
+:root[data-theme="light"] .proj p,:root[data-theme="light"] .skill-group p,:root[data-theme="light"] .resume-block p,:root[data-theme="light"] .resume-block li{color:#625e70}
+:root[data-theme="light"] .chips button{color:#332a3c;background:#fff}
+@media(max-width:850px){header{top:6px;margin-top:6px;width:calc(100% - 12px);border-radius:18px}nav{height:64px;gap:4px}.hero{grid-template-columns:1fr;gap:22px;padding-top:55px}.stage{height:390px;max-width:600px}.hero>div:first-child{max-width:760px}}
+@media(max-width:560px){header{width:calc(100% - 10px)}header>.wrap{padding-inline:10px}nav{height:60px;gap:2px}nav .brand{gap:7px;font-size:12px}.brand-mark{width:31px;height:31px;border-radius:10px}nav a.l{font-size:11px;padding:6px 7px}#theme{width:34px;height:34px}#lang{font-size:11px;padding:6px 8px}.hero{padding-top:42px}.hero h1{font-size:clamp(2.7rem,12vw,4.2rem)}.stage{height:310px}.stage:after{width:300px;height:105px}section{padding:66px 0}.card{padding:19px}}
+@media(prefers-reduced-motion:reduce){.stage:after{animation:none}}
+
+
+/* Preserve the existing community/comments area and its original maroon palette. */
+#community{--maroon:#8f183b;--maroon-d:#4b1027;--accent:#f05b78;--gold:#e7b66a;--bg:#100b10;--card:#191219;--tint:#241720;--ink:#f7eff2;--mute:#b9a5ae;--line:#382632;--surface:rgba(255,255,255,.035)}
+#community .comment-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+#community input,#community textarea{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:13px;background:var(--card);color:var(--ink);font:inherit;outline:none}
+#community textarea{grid-column:1/-1;min-height:130px;resize:vertical}
+#community input:focus,#community textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+#community .comment-actions{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#community #comment-status{font-size:14px;color:var(--mute);min-height:24px}
+#community .hp-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+#community .btn{background:linear-gradient(110deg,#ff304f,#bd123b);border:1px solid rgba(255,110,132,.35);box-shadow:0 9px 28px rgba(237,36,72,.23);color:#fff}
+@media(max-width:620px){#community .comment-form{grid-template-columns:1fr}#community textarea,#community .comment-actions{grid-column:1}}
+
 </style>
 </head>
 <body>
@@ -157,6 +273,7 @@ section{padding:94px 0;border-top:1px solid var(--line)}section h2{font-size:cla
 <button class="ghost" id="pk" type="button" aria-pressed="false" aria-label="Pink theme" title="Pink">♥</button>
 <button class="ghost" id="bw" type="button" aria-pressed="false" aria-label="Black and yellow theme" title="Black and yellow">◆</button>
 <button class="ghost" id="theme" type="button" aria-label="Toggle dark and light theme">☾</button>
+<button class="ghost palette-toggle" id="paletteToggle" type="button" aria-label="Switch to the current maroon theme" title="Switch to maroon theme">Switch to Maroon</button>
 <button class="ghost" id="lang" aria-label="Switch language">فارسی</button>
 </nav></div></header>
 
@@ -441,7 +558,7 @@ apply();
 
 // Community form: notifications are delivered by the Cloudflare Worker.
 (function(){
- const WORKER_URL = 'https://holy-mountain-c312.amiraryadalirian1392.workers.dev'; // Replace after deploying the Worker.
+ const WORKER_URL = 'https://holy-mountain-c312.amiraryadalirian1392.workers.dev'; // Existing deployed Worker.
  const form=document.getElementById('comment-form'); if(!form) return;
  const status=document.getElementById('comment-status'); const submit=document.getElementById('comment-submit');
  form.addEventListener('submit',async function(ev){
@@ -465,6 +582,37 @@ apply();
  });
 })();
 
+</script>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var button=document.getElementById('paletteToggle');
+  if(!button) return;
+  var palette='navy';
+  try { if(localStorage.getItem('arya-palette')==='maroon') palette='maroon'; } catch(e) {}
+  function applyPalette(){
+    if(palette==='navy'){
+      root.setAttribute('data-palette','navy');
+      button.textContent='Switch to Maroon';
+      button.setAttribute('aria-label','Switch to the current maroon theme');
+      button.title='Switch to maroon theme';
+      button.setAttribute('aria-pressed','true');
+    }else{
+      root.removeAttribute('data-palette');
+      button.textContent='Switch to Navy';
+      button.setAttribute('aria-label','Switch to glossy navy theme');
+      button.title='Switch to glossy navy theme';
+      button.setAttribute('aria-pressed','false');
+    }
+  }
+  button.addEventListener('click',function(){
+    palette=palette==='navy'?'maroon':'navy';
+    applyPalette();
+    try { localStorage.setItem('arya-palette',palette); } catch(e) {}
+  });
+  applyPalette();
+})();
 </script>
 </body>
 </html>
